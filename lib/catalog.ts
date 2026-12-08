@@ -464,7 +464,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "deadline": "",
     "audience": "both",
     "id": "nvidia-academic",
@@ -529,7 +529,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "deadline": "",
     "audience": "both",
     "id": "anthropic-researcher",
@@ -558,9 +558,9 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "deadline": "",
-    "audience": "faculty",
+    "audience": "both",
     "id": "anthropic-science",
     "title": "AI for Science Program",
     "agency": "Anthropic",
@@ -581,13 +581,15 @@ export const publicCatalog:Grant[] = [
       "ml"
     ],
     "deadlineType": "rolling",
-    "deadlineNote": "The linked application describes monthly reviews. No fixed closing date or award amount is published here.",
+    "deadlineNote": "Applications are evaluated monthly; this is a review schedule, not a closing deadline. No fixed end date is published.",
     "url": "https://www.anthropic.com/news/ai-for-science-program",
-    "amount": "API credits; amount determined by the program",
-    "eligibility": "Researchers at qualified nonprofit academic or research institutions must explain a substantive natural-science or mathematics question and how AI advances it. Scientific impact, account and program conditions apply.",
+    "amount": "Up to US$50,000 in credits per project under the August 2026 expansion; award depends on review",
+    "eligibility": "Qualified nonprofit and academic researchers may apply across natural sciences and mathematics. Students must qualify through their own research credentials and institutional affiliation; a faculty supervisor’s status does not establish eligibility. Proposals need a substantive scientific question and a clear account of how AI accelerates discovery. Standard model, supported-region and usage-policy conditions apply.",
     "reason": ""
   ,
-  "relatedSources": [{"label":"October 28 expansion through foundations and institutions","url":"https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"},{"label":"Official application and monthly review","url":"https://docs.google.com/forms/d/e/1FAIpQLSfwDGfVg2lHJ0cc0oF_ilEnjvr_r4_paYi7VLlr5cLNXASdvA/viewform?usp=header"}]
+  "relatedSources": [{"label":"Official expansion and up to US$50,000 per project","url":"https://www.anthropic.com/news/expanding-support-for-scientists"},{"label":"October expansion through research institutions","url":"https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"},{"label":"Application and monthly review process","url":"https://docs.google.com/forms/d/e/1FAIpQLSfwDGfVg2lHJ0cc0oF_ilEnjvr_r4_paYi7VLlr5cLNXASdvA/viewform"}]
+,
+  "studentAccess": "check"
 },
   {
     "checked": "2026-12-06",
@@ -733,7 +735,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "deadline": "",
     "audience": "both",
     "support": "Compute",
@@ -774,7 +776,7 @@ export const publicCatalog:Grant[] = [
     "institutionCountry": "US"
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "deadline": "",
     "audience": "both",
     "support": "Compute",
@@ -820,7 +822,7 @@ export const publicCatalog:Grant[] = [
     "institutionCountry": "US"
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "deadline": "",
     "audience": "both",
     "support": "Compute",
@@ -861,7 +863,7 @@ export const publicCatalog:Grant[] = [
     "institutionCountry": "US"
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "deadline": "",
     "audience": "faculty",
     "support": "Compute",
@@ -928,7 +930,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "deadline": "",
     "audience": "both",
     "support": "Compute",
@@ -994,7 +996,7 @@ export const publicCatalog:Grant[] = [
     ]
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "deadline": "",
     "audience": "faculty",
     "support": "Compute",
@@ -1078,7 +1080,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "deadline": "",
     "audience": "faculty",
     "support": "Compute",
@@ -1173,7 +1175,7 @@ export const publicCatalog:Grant[] = [
     ],
     "amount": "API credits and higher rate limits; amount determined by review",
     "eligibility": "Academic/research affiliation is required; faculty, research staff and PhD students are included. Supported locations and program terms apply. Review interests include evaluation, safety, reasoning, multimodal learning and scientific discovery.",
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "reason": ""
   },
   {
@@ -1208,7 +1210,7 @@ export const publicCatalog:Grant[] = [
     ],
     "amount": "Resource allocations, generally for 12 months; no universal maximum",
     "eligibility": "US-based institutional researchers, including postdocs, can lead requests. Graduate students need a qualified PI. Provider restrictions apply. A scientific/resource justification, scaling evidence and CVs are required.",
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "reason": "",
     "institutionCountry": "US"
   },
@@ -1651,7 +1653,7 @@ export const publicCatalog:Grant[] = [
   "amount": "US$75,000 research gift plus one travel allowance: US$7,500 for US/Canada/Mexico-based awardees; US$20,000 elsewhere",
   "eligibility": "Accredited university/research-institution affiliation worldwide; each PI holds a PhD or equivalent terminal degree. Up to two PIs, one award. Research must address AI and work with policy relevance; workshops and written research outputs are expected.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-08"
 },
 {
   "id": "nebius-research",
@@ -2194,13 +2196,15 @@ export const publicCatalog:Grant[] = [
   "studentAccess": "check",
   "deadline": "2027-01-15",
   "deadlineType": "date",
-  "deadlineNote": "January 15, 2027; cutoff time and time zone are unpublished. Both official sources now require one thesis-advisor recommendation. First-year eligibility and internship location still differ; confirm these conditions.",
+  "deadlineNote": "January 15, 2027; cutoff hour and time zone remain unpublished. One thesis-advisor letter is required. Confirm first-year eligibility and internship location because official pages differ. The application form marks a cover letter required although its prose calls it optional; the research proposal field specifies at most 1,500 words, excluding references and tables.",
   "url": "https://nebius.com/phd-fellowship-program",
   "relatedSources": [{"label":"Application agrees on January 15 and one advisor letter; other conditions differ","url":"https://careers.nebius.com/job?board=nebius_phd_fellowship&gh_jid=5016273101"}],
   "amount": "Up to $120,000 including the mandatory 3-month internship; 9-month fellowship September 2027–May 2028. Confirm award currency and payment terms.",
   "eligibility": "Full-time PhD enrolment throughout the award, research fit and a mandatory internship are required; concurrent fellowships are excluded. One thesis-advisor letter is required. The programme FAQ requires entry into year two, while the application welcomes first-years; remote/on-site internship descriptions also differ. Confirm degree stage, internship location and work authorisation.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-08"
+,
+  "source": "December 8: programme and live application read. Application additionally lists confidential computing and agent security, but still refers to three core research areas; confirm scope for a security-focused proposal."
 },
 {
   "id": "taiwan-daad-summer-2027",
@@ -2337,7 +2341,7 @@ export const publicCatalog:Grant[] = [
   "amount": "One year, potentially renewable by mutual agreement; amount unpublished.",
   "eligibility": "PhD after September 2025 or before the start date; resident IBM Yorktown Heights appointment. CV, dissertation abstract, 2–3-page research statement and three or more references including thesis advisor. Confirm work authorisation; no nationality entitlement inferred.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-08"
 },
 {
   "id": "simons-software-faculty-2027",
@@ -2394,7 +2398,7 @@ export const publicCatalog:Grant[] = [
   "deadline": "2026-12-17T23:59",
   "deadlineTimezone": "America/Los_Angeles",
   "deadlineType": "fixed",
-  "deadlineNote": "Mandatory letter of intent due December 17, 2026 at 11:59 pm Pacific. Only invited applicants proceed to the March 12, 2027 full-application cutoff, also 11:59 pm Pacific. Twelve-month fellowship begins June 1, 2027.",
+  "deadlineNote": "Required LOI: December 17, 2026, 11:59 pm Pacific (UTC−8). Invited full applications are listed for March 12, 2027 at 11:59 pm Pacific, also labelled UTC−8 by the call despite daylight-saving time; invitees should confirm that later cutoff. The March stage does not replace the LOI. Fellowship begins June 1, 2027.",
   "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
   "amount": "US$125,000: US$100,000 stipend plus US$25,000 project budget",
   "eligibility": "Individuals worldwide may apply subject to legal receipt of US funding and a personal USD-capable bank account. No university nomination is needed; employed applicants and students may apply and retain other salary. Technical leadership, a feasible public-benefit project and open licensing are required. Allow roughly 5–10 monthly hours for community participation. Confirm in-person commitments: the RFP describes July kickoff and October MozFest attendance as mandatory, but the FAQ says optional and preferred.",
@@ -2417,7 +2421,7 @@ export const publicCatalog:Grant[] = [
     }
   ],
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-08"
 },
 {
   "id": "noaa-cpo-ml-2027",
@@ -2493,7 +2497,9 @@ export const publicCatalog:Grant[] = [
     }
   ],
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-08"
+,
+  "source": "December 8: the official call still lists December 8 for the first cohort. No extension, cutoff hour, time zone or confirmed US applicant eligibility is published."
 },
 {
   "id": "openai-academic-researchers",
@@ -2518,7 +2524,7 @@ export const publicCatalog:Grant[] = [
   "deadlineType": "unknown",
   "deadlineNote": "Applications opened November 23, 2026; first-come capacity for up to 50,000 eligible applications. No fixed closing date is announced. Remaining places were not verifiable through the sign-in-gated application.",
   "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers/",
-  "amount": "Three Plus seats total for up to one year; API credits and cash are not included",
+  "amount": "Three Plus seats total for up to 12 months, with one shared grant end date; later collaborators receive only the remaining term. No cash or API credits.",
   "eligibility": "Eligible academic research faculty and postdocs in supported countries must complete identity and affiliation checks and have relevant publications within the past three years. Mathematics and computer science are covered. The lead may name two collaborators from the same or other academic institutions, subject to verification. Student status alone does not qualify an independent lead application; current country and institutional rules govern.",
   "relatedSources": [
     {
@@ -2535,7 +2541,7 @@ export const publicCatalog:Grant[] = [
     }
   ],
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-08"
 },
 {
   "id": "openai-rosalind-academic",
@@ -2576,7 +2582,7 @@ export const publicCatalog:Grant[] = [
     }
   ],
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-08"
 },
 {
   "id": "nsf-nserc-ai-quantum",
@@ -2614,5 +2620,55 @@ export const publicCatalog:Grant[] = [
   ],
   "reason": "",
   "checked": "2026-12-06"
+},
+{
+  "id": "anthropic-team-scientists",
+  "title": "Claude Team Plan for Scientists",
+  "agency": "Anthropic",
+  "code": "Verified research groups · limited promotional availability",
+  "summary": "Discounted Claude Team seats for academic and nonprofit research groups, with a separately claimable monthly API-credit benefit.",
+  "tags": [
+    "Statistics",
+    "Mathematics",
+    "Machine learning",
+    "Scientific computing",
+    "Biomedical",
+    "API credits"
+  ],
+  "collections": [
+    "industry",
+    "compute",
+    "ml",
+    "students"
+  ],
+  "audience": "both",
+  "studentAccess": "check",
+  "support": "Compute",
+  "deadline": "",
+  "deadlineType": "unknown",
+  "deadlineNote": "No fixed deadline. Promotional places are limited and may close at any time; remaining availability and final pricing are confirmed only after verification. Reviews typically take 5–7 business days, not a submission deadline.",
+  "url": "https://claude.com/programs/team-plan-for-scientists",
+  "amount": "Advertised promotion: Standard seats US$0/month; optional Premium seats US$15/month for 12 months, 1–25 seats per group. Current API benefit: US$20 per Standard or US$100 per Premium seat monthly, pooled up to US$500.",
+  "eligibility": "PIs or equivalent at accredited universities or nonprofit research institutes in natural sciences, mathematics, computer science, engineering and related fields may apply in supported regions. One plan per lab; verified PIs can invite postdocs and graduate students. Commercial teams are excluded. Confirm institutional agreements first. The seat offer requires a payment method and renews at then-current pricing after the promotional period; 90 days of inactivity can end the promotion. Monthly API credits require seven days on an eligible plan and an authorised owner linking one Console organisation; unused credits expire each billing cycle. Extra usage is separate, and the seat promotion does not discount API rates.",
+  "relatedSources": [
+    {
+      "label": "Scientist eligibility and seat FAQ",
+      "url": "https://support.claude.com/en/articles/16634237-claude-team-plan-for-scientists"
+    },
+    {
+      "label": "Promotional terms, payment and renewal",
+      "url": "https://www.anthropic.com/legal/team-plan-for-scientists-terms"
+    },
+    {
+      "label": "Monthly API credit amounts and claiming rules",
+      "url": "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans"
+    },
+    {
+      "label": "Research-group verification",
+      "url": "https://claude.ai/labs-verification/attestation"
+    }
+  ],
+  "reason": "",
+  "checked": "2026-12-08"
 }
 ];
