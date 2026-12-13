@@ -3,7 +3,7 @@ import type {Grant} from './grants';
 // Public program facts only. Never copy an individual’s profile, research-fit notes or tracked items here.
 export const publicCatalog:Grant[] = [
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "faculty",
     "support": "Grant",
@@ -29,7 +29,7 @@ export const publicCatalog:Grant[] = [
     "institutionCountry": "US"
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "2027-07-28",
     "audience": "faculty",
     "support": "Grant",
@@ -55,7 +55,7 @@ export const publicCatalog:Grant[] = [
     "institutionCountry": "US"
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "2026-10-16",
     "audience": "faculty",
     "support": "Grant",
@@ -76,11 +76,11 @@ export const publicCatalog:Grant[] = [
     "deadlineNote": "Closed: new applications were due October 16, 2026; the November 16 resubmission/revision round has also ended. The separately listed next new-application date is February 16, 2027. Preserve submitted proposals and their original dates.",
     "url": "https://grants.nih.gov/grants/guide/pa-files/PA-25-304.html",
     "amount": "Up to US$275,000 direct costs over 2 years",
-    "eligibility": "Must fit a participating NIH institute. Clinical trials are not allowed. Confirm institute participation, registrations, and application type.",
+    "eligibility": "Must fit a participating NIH institute. Clinical trials are not allowed. Confirm institute participation, registrations, and application type. Foreign subawards/subcontracts are not permitted under this NOFO; international funded collaborations need a designated NOFO. Unfunded foreign components and permitted foreign consultants are distinct.",
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "faculty",
     "support": "Grant",
@@ -105,7 +105,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "faculty",
     "support": "Grant",
@@ -130,7 +130,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "2026-11-11T23:59",
     "audience": "faculty",
     "support": "Research award",
@@ -151,7 +151,7 @@ export const publicCatalog:Grant[] = [
     ],
     "deadlineTimezone": "America/Los_Angeles",
     "deadlineType": "fixed",
-    "deadlineNote": "Closed: the Fall 2026 round ended November 11, 2026, 11:59 pm Pacific, after extension from November 4. One proposal per PI across all four tracks in the call. No next-cycle date is verified.",
+    "deadlineNote": "Closed: the Fall 2026 round ended November 11, 2026, 11:59 pm Pacific, after extension from November 4. One proposal per PI per call period across Amazon tracks. No next-cycle date is verified.",
     "url": "https://www.amazon.science/research-awards/call-for-proposals/multilingual-and-contextual-ai-evaluation-call-for-proposals-fall-2026",
     "amount": "Funds and AWS credits; each no more than US$50,000 on average",
     "eligibility": "Full-time faculty or eligible permanent nonprofit researchers; check all Amazon program and conflict rules. One proposal per PI per call period across Amazon tracks. One-time gifts with no administrative overhead. Address relevant communities and public evaluation tools or datasets.",
@@ -164,7 +164,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "both",
     "support": "Compute",
@@ -195,7 +195,7 @@ export const publicCatalog:Grant[] = [
   "relatedSources": [{"label":"Allocation policy and initial awards","url":"https://allocations.access-ci.org/allocations-policy"},{"label":"Request instructions","url":"https://allocations.access-ci.org/prepare-requests"}]
 },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "both",
     "support": "Compute",
@@ -224,7 +224,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "both",
     "support": "Compute",
@@ -255,7 +255,7 @@ export const publicCatalog:Grant[] = [
   "relatedSources": [{"label":"Application and renewal rules","url":"https://support.google.com/google-cloud-higher-ed/answer/10724468?hl=en"},{"label":"Credit amounts and expiration","url":"https://support.google.com/google-cloud-higher-ed/answer/10723679?hl=en"},{"label":"Institution and country eligibility","url":"https://support.google.com/google-cloud-higher-ed/answer/10324705?hl=en"}]
 },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "both",
     "support": "Compute",
@@ -284,7 +284,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "2026-11-02T20:00",
     "audience": "faculty",
     "support": "Grant",
@@ -314,7 +314,7 @@ export const publicCatalog:Grant[] = [
   "relatedSources": [{"label":"NSERC individual affiliation requirements","url":"https://nserc-crsng.canada.ca/en/funding/eligibility/individual-eligibility"}]
 },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "2026-10-30",
     "audience": "students",
     "support": "Fellowship",
@@ -342,7 +342,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "2026-10-23T20:00",
     "audience": "students",
     "support": "Fellowship",
@@ -371,7 +371,7 @@ export const publicCatalog:Grant[] = [
     "institutionCountry": "US"
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "2026-10-19T20:00",
     "audience": "students",
     "support": "Scholarship",
@@ -401,7 +401,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "students",
     "support": "Fellowship",
@@ -429,7 +429,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "2026-11-11T23:59",
     "audience": "faculty",
     "id": "amazon-agentic-ai",
@@ -451,7 +451,7 @@ export const publicCatalog:Grant[] = [
     ],
     "deadlineTimezone": "America/Los_Angeles",
     "deadlineType": "fixed",
-    "deadlineNote": "Closed: the Fall 2026 round ended November 11, 2026, 11:59 pm Pacific, after extension from November 4. One proposal per PI across all four tracks in the call. No next-cycle date is verified.",
+    "deadlineNote": "Closed: the Fall 2026 round ended November 11, 2026, 11:59 pm Pacific, after extension from November 4. One proposal per PI per call period across Amazon tracks. No next-cycle date is verified.",
     "url": "https://www.amazon.science/research-awards/call-for-proposals/aws-agentic-ai-call-for-proposals-fall-2026",
     "relatedSources": [
       {
@@ -464,7 +464,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-08",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "both",
     "id": "nvidia-academic",
@@ -500,7 +500,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "both",
     "id": "google-trc",
@@ -529,7 +529,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-08",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "both",
     "id": "anthropic-researcher",
@@ -558,7 +558,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-08",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "both",
     "id": "anthropic-science",
@@ -592,7 +592,7 @@ export const publicCatalog:Grant[] = [
   "studentAccess": "check"
 },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "faculty",
     "id": "azure-research",
@@ -645,10 +645,10 @@ export const publicCatalog:Grant[] = [
     "eligibility": "An eligible Taiwan institution submits the application. Overseas experts may be invited; a Taiwan appointment is not a prerequisite for the visitor. Physical visits require at least two public lectures under the rules.",
     "reason": ""
   , relatedSources:[{"label":"October 19 amendment, effective November 1, 2026","url":"https://law.nstc.gov.tw/NewsContent.aspx?id=152453"}],
-  "source": "Rules last substantively checked November 22; direct legal text remained unavailable on December 6. Historical terms require host confirmation."
+  "source": "Legal details last substantively verified November 22. December 13 retrieval of the legal page and amendment failed; no fresh legal verification or new deadline is claimed."
 },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "faculty",
     "id": "taiwan-nstc-visiting-faculty",
@@ -667,7 +667,7 @@ export const publicCatalog:Grant[] = [
     "collections": [
       "taiwan"
     ],
-    "deadlineType": "unknown",
+    "deadlineType": "rolling",
     "deadlineNote": "Coordinate the host application and review schedule. Visits are normally 3–12 months; no fixed submission deadline is verified here.",
     "url": "https://law.nstc.gov.tw/LawContent.aspx?id=FL031557",
     "amount": "Approved research / teaching remuneration and round-trip economy airfare",
@@ -675,7 +675,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   ,
   "relatedSources": [{"label":"Current NSTC visiting-personnel FAQ","url":"https://www.nstc.gov.tw/folksonomy/qaList/e60c1b6b-7fd9-4b85-bad0-5220ec724099?l=ch"}],
-  "source": "December 6: current NSTC FAQ checked; direct law page unavailable. Detailed legal terms retain prior verification."
+  "source": "December 13: NSTC FAQ confirms ongoing review and visiting-personnel conditions. The full legal page remained unavailable; this is not fresh verification of all legal eligibility terms."
 },
   {
     "checked": "2026-10-18",
@@ -704,9 +704,9 @@ export const publicCatalog:Grant[] = [
     "amount": "Visiting financial support; round-trip airfare is excluded",
     "eligibility": "Previous call: 2–4 researchers from different institutions, including at least one outside Taiwan, for a 2–8 week mathematical-science visit. A prior Taiwan appointment was not specified. Confirm the current requirements with NCTS.",
     "reason": ""
-  , source:"Previous call checked October 18; December 6 current-call retrieval still provides navigation only."},
+  , source:"Current call details last substantively checked October 18. December 13 retrieval returned navigation only; no current exact deadline was verified."},
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "faculty",
     "id": "taiwan-nchc-compute",
@@ -735,7 +735,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-08",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "both",
     "support": "Compute",
@@ -776,7 +776,7 @@ export const publicCatalog:Grant[] = [
     "institutionCountry": "US"
   },
   {
-    "checked": "2026-12-08",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "both",
     "support": "Compute",
@@ -822,7 +822,7 @@ export const publicCatalog:Grant[] = [
     "institutionCountry": "US"
   },
   {
-    "checked": "2026-12-08",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "both",
     "support": "Compute",
@@ -863,7 +863,7 @@ export const publicCatalog:Grant[] = [
     "institutionCountry": "US"
   },
   {
-    "checked": "2026-12-08",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "faculty",
     "support": "Compute",
@@ -894,7 +894,7 @@ export const publicCatalog:Grant[] = [
     "institutionCountry": "US"
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "both",
     "support": "Compute",
@@ -930,7 +930,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-08",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "both",
     "support": "Compute",
@@ -960,7 +960,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "both",
     "support": "Compute",
@@ -996,7 +996,7 @@ export const publicCatalog:Grant[] = [
     ]
   },
   {
-    "checked": "2026-12-08",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "faculty",
     "support": "Compute",
@@ -1024,7 +1024,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "faculty",
     "support": "Compute",
@@ -1052,7 +1052,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "faculty",
     "support": "Compute",
@@ -1080,7 +1080,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-08",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "faculty",
     "support": "Compute",
@@ -1114,7 +1114,7 @@ export const publicCatalog:Grant[] = [
     "reason": ""
   },
   {
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "deadline": "",
     "audience": "faculty",
     "support": "Compute",
@@ -1175,7 +1175,7 @@ export const publicCatalog:Grant[] = [
     ],
     "amount": "API credits and higher rate limits; amount determined by review",
     "eligibility": "Academic/research affiliation is required; faculty, research staff and PhD students are included. Supported locations and program terms apply. Review interests include evaluation, safety, reasoning, multimodal learning and scientific discovery.",
-    "checked": "2026-12-08",
+    "checked": "2026-12-13",
     "reason": ""
   },
   {
@@ -1210,7 +1210,7 @@ export const publicCatalog:Grant[] = [
     ],
     "amount": "Resource allocations, generally for 12 months; no universal maximum",
     "eligibility": "US-based institutional researchers, including postdocs, can lead requests. Graduate students need a qualified PI. Provider restrictions apply. A scientific/resource justification, scaling evidence and CVs are required.",
-    "checked": "2026-12-08",
+    "checked": "2026-12-13",
     "reason": "",
     "institutionCountry": "US"
   },
@@ -1250,7 +1250,7 @@ export const publicCatalog:Grant[] = [
     ],
     "amount": "Up to 9.1 machine-days per PI; noncommercial molecular dynamics",
     "eligibility": "US academic/nonprofit faculty or staff PI; one PI application per round. Students/postdocs participate through a qualified PI; international co-PIs are allowed. Requires a technically feasible biomolecular simulation, not general ML/GPU training. Returning PIs must supply a progress report; data-sharing conditions apply.",
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "reason": "",
     "institutionCountry": "US"
   },
@@ -1293,9 +1293,11 @@ export const publicCatalog:Grant[] = [
     ],
     "amount": "Compute, storage and cloud allocations; assessed by requested resources",
     "eligibility": "An eligible Canadian institutional PI must lead or sponsor the project. Collaborators and students participate through that PI. Canadian citizenship alone does not establish eligibility; verify RAC-specific conditions.",
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "reason": ""
-  },
+  ,
+  "source": "December 13: official UBC deadline notice and Alliance access policy checked; the full RAC guide remained inaccessible. November 3 intake remains closed."
+},
   {
     "id": "nserc-alliance-international",
     "title": "Alliance International Collaboration Grants",
@@ -1323,7 +1325,7 @@ export const publicCatalog:Grant[] = [
     "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/alliance-international-collaboration-grants",
     "amount": "CAD$20,000–100,000 annually for up to 3 years, for Canadian activities only",
     "eligibility": "Eligible Canadian applicants/co-applicants need an active peer-reviewed NSERC award as primary applicant. International university faculty need their own national peer-reviewed award, whose original proposal includes the Canadian team and roles. NSERC does not cover international collaborators’ expenses. Each team supplies at least 25% of the combined budget; one application per 12 months. Canadian lead/co-applicants must also meet NSERC individual eligibility. If primary affiliation is outside Canada, full-time affiliation with an eligible Canadian institution is required for the grant’s duration; a Canadian adjunct appointment alone is insufficient. International academic counterparts must have primary university employment; nonacademic partners and collaborators are excluded.",
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "reason": ""
   ,
   "relatedSources": [{"label":"NSERC individual affiliation requirements","url":"https://nserc-crsng.canada.ca/en/funding/eligibility/individual-eligibility"}]
@@ -1344,13 +1346,13 @@ export const publicCatalog:Grant[] = [
     "deadlineNote": "February 16, 2027, 5 pm in the applicant organization’s local time, explicitly listed in the NOFO. Confirm the organization’s time zone and internal routing. Resubmissions use separate dates.",
     "url": "https://grants.nih.gov/grants/guide/pa-files/PA-25-304.html",
     "amount": "Up to US$275,000 direct costs over 2 years",
-    "eligibility": "Submit through an eligible organization and fit a participating NIH institute’s mission. Clinical trials are not allowed. Confirm registrations, application type and institutional approvals.",
+    "eligibility": "Submit through an eligible organization and fit a participating NIH institute’s mission. Clinical trials are not allowed. Confirm registrations, application type and institutional approvals. Foreign subawards/subcontracts are not permitted under this NOFO; international funded collaborations need a designated NOFO. Unfunded foreign components and permitted foreign consultants are distinct.",
     "collections": [
       "ml"
     ],
     "audience": "faculty",
     "support": "Grant",
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "reason": ""
   },
   {
@@ -1385,7 +1387,7 @@ export const publicCatalog:Grant[] = [
     "checked": "2026-11-08",
     "reason": ""
   ,
-  "source": "December 6: archived fellowship call unavailable; no reopened fellowship verified. Prior substantive verification date retained."
+  "source": "December 13: current Quine home/join pages did not establish a reopened fellowship. Historical fellowship/portal details remain unavailable; retain the prior substantive verification date."
 },
   {
     "id": "canada-postdoctoral-nserc-2026",
@@ -1420,7 +1422,7 @@ export const publicCatalog:Grant[] = [
     "audience": "students",
     "studentAccess": "canada",
     "support": "Fellowship",
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "reason": ""
   },
   {
@@ -1447,7 +1449,7 @@ export const publicCatalog:Grant[] = [
     ],
     "audience": "faculty",
     "support": "Grant",
-    "checked": "2026-12-06",
+    "checked": "2026-12-13",
     "reason": "",
     "institutionCountry": "US"
   },
@@ -1472,7 +1474,7 @@ export const publicCatalog:Grant[] = [
   "deadline": "2026-11-11T23:59",
   "deadlineType": "fixed",
   "deadlineTimezone": "America/Los_Angeles",
-  "deadlineNote": "Closed: the Fall 2026 round ended November 11, 2026, 11:59 pm Pacific, after extension from November 4. One proposal per PI across all four tracks in the call. No next-cycle date is verified.",
+  "deadlineNote": "Closed: the Fall 2026 round ended November 11, 2026, 11:59 pm Pacific, after extension from November 4. One proposal per PI per call period across Amazon tracks. No next-cycle date is verified.",
   "url": "https://www.amazon.science/research-awards/call-for-proposals/ai-for-information-security-call-for-proposals-fall-2026",
   "relatedSources": [
     {
@@ -1484,7 +1486,7 @@ export const publicCatalog:Grant[] = [
   "eligibility": "Full-time faculty or eligible permanent nonprofit researchers, subject to program and conflict rules. One proposal per PI per call period; no administrative overhead. The call encourages proposals of at most four pages excluding appendices.",
   "audience": "faculty",
   "support": "Research award",
-  "checked": "2026-12-06",
+  "checked": "2026-12-13",
   "reason": ""
 },
 {
@@ -1521,7 +1523,7 @@ export const publicCatalog:Grant[] = [
   "audience": "students",
   "studentAccess": "canada",
   "support": "Scholarship",
-  "checked": "2026-12-06",
+  "checked": "2026-12-13",
   "reason": ""
 },
 {
@@ -1557,7 +1559,7 @@ export const publicCatalog:Grant[] = [
   "audience": "both",
   "studentAccess": "check",
   "support": "Compute",
-  "checked": "2026-12-06",
+  "checked": "2026-12-13",
   "reason": ""
 },
 {
@@ -1565,7 +1567,7 @@ export const publicCatalog:Grant[] = [
   "title": "myresearchcloud Free Research Compute",
   "agency": "myresearchcloud.ca",
   "code": "Canadian non-commercial research access",
-  "summary": "Free Canadian-hosted CPU, fractional GPU and storage resources for qualifying research, education and public-interest projects.",
+  "summary": "Canadian-hosted research computing with an open 2027 application route.",
   "tags": [
     "Canada",
     "Machine learning",
@@ -1580,22 +1582,19 @@ export const publicCatalog:Grant[] = [
     "students"
   ],
   "deadline": "",
-  "deadlineType": "unknown",
-  "deadlineNote": "Applications are linked, but no closing date or review timing is published. One free lifetime allocation runs for one year from provisioning, without automatic renewal.",
+  "deadlineType": "rolling",
+  "deadlineNote": "Ongoing review for 2027 applications. No fixed cutoff; at most one free lifetime allocation for up to 12 months.",
   "url": "https://www.myresearchcloud.ca/faq",
-  "relatedSources": [
-    {
-      "label": "Free instance options and application",
-      "url": "https://www.myresearchcloud.ca/free-services"
-    }
-  ],
-  "amount": "CPU or fractional GPU instances and storage, subject to capacity; one free year",
+  "relatedSources": [{"label":"Free instance options and application","url":"https://www.myresearchcloud.ca/free-services"}],
+  "amount": "Approved CPU/GPU resources and storage, up to one year; configuration and capacity need confirmation",
   "eligibility": "The provider lists Canadian citizens, permanent residents and students at Canadian institutions. Projects must be non-commercial Canadian research or public-interest work. Overseas applicants must confirm their project qualifies. Capacity, provider approval and terms apply; no free continuing service is promised.",
   "audience": "both",
   "studentAccess": "canada",
   "support": "Compute",
-  "checked": "2026-12-06",
+  "checked": "2026-12-13",
   "reason": ""
+,
+  "source": "December 13: free-services page and FAQ checked. Their GPU configurations differ; confirm the awarded hardware. The 60% allocated figure is dated December 2, not a live availability measure."
 },
 {
   "id": "nsf-ai-datasets-2026",
@@ -1623,7 +1622,7 @@ export const publicCatalog:Grant[] = [
   "amount": "Impact awards up to US$2 million and Flagship awards up to US$5 million, each up to 3 years; Planning grants up to US$200,000 under PAPPG guidance",
   "eligibility": "Eligible US higher-education, research nonprofit, commercial, government and tribal organizations; federal organizations follow PAPPG limitations. No extra PI restrictions. Existing community datasets are required; new data collection is out of scope. Use one lead with subawards for multi-organization proposals. Planning grants follow PAPPG requirements.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "microsoft-aiei-cohort4",
@@ -1653,7 +1652,7 @@ export const publicCatalog:Grant[] = [
   "amount": "US$75,000 research gift plus one travel allowance: US$7,500 for US/Canada/Mexico-based awardees; US$20,000 elsewhere",
   "eligibility": "Accredited university/research-institution affiliation worldwide; each PI holds a PhD or equivalent terminal degree. Up to two PIs, one award. Research must address AI and work with policy relevance; workshops and written research outputs are expected.",
   "reason": "",
-  "checked": "2026-12-08"
+  "checked": "2026-12-13"
 },
 {
   "id": "nebius-research",
@@ -1690,14 +1689,14 @@ export const publicCatalog:Grant[] = [
   "amount": "Project-dependent GPU cloud credits, Token Factory tokens and Tavily credits; no fixed standard amount",
   "eligibility": "Faculty, postgraduate/PhD students, postdocs and accredited-institution/nonprofit researchers. Proposals need clear research goals, feasible methods and justified resources. Open outputs and public acknowledgment/communications participation are preferred; confirm service and location restrictions. One applicant per team/project; no additional credits for the same project. Confirm any later different-project application with the program.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "alcf-discretionary",
   "title": "ALCF Director’s Discretionary Allocations",
   "agency": "Argonne National Laboratory",
   "code": "Leadership computing preparation",
-  "summary": "Small allocations to improve application performance, prepare major compute proposals or use the ALCF AI Testbed.",
+  "summary": "Reviewed allocations for scientific computing, AI Testbed work and hosted model inference.",
   "tags": [
     "Scientific computing",
     "High performance computing",
@@ -1715,9 +1714,11 @@ export const publicCatalog:Grant[] = [
   "deadlineNote": "Year-round applications. Awards usually last 3–6 months and are renewable; no fixed cutoff.",
   "url": "https://www.alcf.anl.gov/science/directors-discretionary-allocation-program",
   "amount": "Small resource allocations, sized to application readiness and ability to scale",
-  "eligibility": "Academic, industry and government researchers; DOE sponsorship is not required. A demonstrated need for leadership-class resources is essential. Confirm system-specific access requirements and application readiness.",
+  "eligibility": "Academic, industry and government researchers; DOE sponsorship is not required. A demonstrated need for leadership-class resources is essential. Confirm system-specific access requirements and application readiness. Inference endpoints require approved ALCF/DOE identity and account/project onboarding; public API access is not automatic.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
+,
+  "relatedSources": [{"label":"Inference endpoint access and identities","url":"https://docs.alcf.anl.gov/services/inference-endpoints/"}]
 },
 {
   "id": "amazon-synthetic-multimodal",
@@ -1742,7 +1743,7 @@ export const publicCatalog:Grant[] = [
   "deadline": "2026-11-11T23:59",
   "deadlineTimezone": "America/Los_Angeles",
   "deadlineType": "fixed",
-  "deadlineNote": "Closed: the Fall 2026 round ended November 11, 2026, 11:59 pm Pacific, after extension from November 4. One proposal per PI across all four tracks in the call. No next-cycle date is verified.",
+  "deadlineNote": "Closed: the Fall 2026 round ended November 11, 2026, 11:59 pm Pacific, after extension from November 4. One proposal per PI per call period across Amazon tracks. No next-cycle date is verified.",
   "url": "https://www.amazon.science/research-awards/call-for-proposals/synthetic-data-generation-for-multimodal-perception-call-for-proposals-fall-2026",
   "relatedSources": [
     {
@@ -1753,7 +1754,7 @@ export const publicCatalog:Grant[] = [
   "amount": "Average awards described as no more than US$80,000 funds plus US$40,000 AWS credits; not individual hard caps",
   "eligibility": "Full-time faculty at accredited academic institutions or eligible permanent nonprofit researchers, subject to ARA rules. Requires a substantive multimodal/synthetic-data project, one-year plan, evaluation metrics and open outputs. No administrative overhead.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "simons-travel-2027",
@@ -1780,7 +1781,7 @@ export const publicCatalog:Grant[] = [
   "amount": "Up to US$8,400/year for five years, including indirect costs; US$6,000/year for PI-directed travel/research expenses",
   "eligibility": "PhD plus full-time tenured/tenure-track appointment in a US mathematics department with a PhD program. Statistics-only departmental appointments are ineligible. At application, disallowed external PI/co-PI grants may not extend beyond September 1, 2027; named fellowship, conference, student/postdoc and AMS-Simons exceptions apply. No citizenship restriction or salary/teaching-buyout support.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "simons-dissertation-2027",
@@ -1809,7 +1810,7 @@ export const publicCatalog:Grant[] = [
   "amount": "US$38,400 total over two years including indirect costs; US$15,000/year in fellow-directed research support",
   "eligibility": "Full-time third-year student in a five-year PhD program in a PhD-granting mathematics department at a US institution. No citizenship restriction. Confirm departmental/program eligibility; mathematical-statistics topic overlap alone does not establish eligibility. Foundation employee restrictions apply.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "simons-empire-ai-2027",
@@ -1838,7 +1839,7 @@ export const publicCatalog:Grant[] = [
   "amount": "No fixed individual maximum; a US$6 million total program budget supports 6–12 awards over two years, June 2027–May 2029",
   "eligibility": "Lead PI must be tenured/tenure-track at Columbia, Cornell, CUNY, SUNY, RPI, NYU, Rochester, RIT or Icahn Mount Sinai. Additional PIs at eligible outside institutions can participate via subcontract. Terminal degree and faculty/equivalent role required; no citizenship restriction. Must use Empire AI multinode GPUs. China/Hong Kong institution/subcontract restrictions apply.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "simons-math-ai-institutes-2027",
@@ -1866,7 +1867,7 @@ export const publicCatalog:Grant[] = [
   "amount": "Up to US$500,000 over two years including indirect costs; possible separate partner awards are not guaranteed",
   "eligibility": "Established educational/nonprofit institutes and research centers with physical space. Not for creating an institute or supporting a center focused primarily on faculty at one university; experimentally focused national laboratories are excluded. China-based institutions and related funding routes are excluded. Institutional, rather than individual-faculty, application.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "swiss-ai-small-compute",
@@ -1904,14 +1905,14 @@ export const publicCatalog:Grant[] = [
   "amount": "Up to 32,000 GPU hours on CSCS Alps; typically 20,000–32,000 hours over six months",
   "eligibility": "Team needs a member with at least 50% FTE permanent research or tenure-track professor employment at a recognized Swiss research institution for the whole project, plus supporting Swiss PI signature. International collaboration is welcome; foreign affiliation alone is insufficient. GPU experience, research plan, technical appendix and CVs required. Nonacademic or company-affiliated additional team members cannot request or directly access the compute resources.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "mitacs-g7-ai-mobility",
   "title": "Globalink Research Award — G7 AI Adoption",
   "agency": "Mitacs",
   "code": "Canada–G7 research mobility",
-  "summary": "Student and postdoctoral mobility for foundational/applied AI and translation into practical use.",
+  "summary": "The limited G7 AI mobility allocation is exhausted; the programme is closed.",
   "tags": [
     "Machine learning",
     "AI adoption",
@@ -1928,13 +1929,13 @@ export const publicCatalog:Grant[] = [
   "support": "Research visit",
   "studentAccess": "check",
   "deadline": "",
-  "deadlineType": "rolling",
-  "deadlineNote": "Processed in submission order until internship units are exhausted. Prefer applying at least 16 weeks before the start; allow 1–3 weeks for Canadian institutional signatures.",
+  "deadlineType": "pending",
+  "deadlineNote": "Closed: all available G7 AI Adoption internship units have been allocated. No closure day or reopening date is published. Standard Globalink Research Award streams have separate allocation rules.",
   "url": "https://www.mitacs.ca/our-programs/globalink-research-award/",
   "amount": "CAD6,000 per 12–24-week internship unit, maximum two units; intern expenses and stipend, not faculty funding",
   "eligibility": "Eligible senior undergraduates, graduate students and postdocs with home/host academic supervisors and Mitacs Full Member Canadian university involvement. Mobility is between Canada and another G7 country, including the US. Home-institution status, citizenship/destination and prior-host restrictions apply. Confirm the precise direction and institution eligibility with Mitacs before applying.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 }
 ,
 {
@@ -1963,7 +1964,7 @@ export const publicCatalog:Grant[] = [
   "amount": "US$100,000–4 million normally; mathematics and eligible non-PhD-granting institutions may request less. Acquisition up to 3 years; development up to 5 years.",
   "eligibility": "US higher-education institutions, eligible US nonprofit research organisations and Tribal Nations. No NSF organisation or PI/co-PI submission limits in this solicitation. A shared instrument, user/management plan and institutional operations/maintenance letter are required. Scientific fit and instrument scope must be justified. General-purpose/supporting equipment and primarily disease-directed research instrumentation are excluded; the stated bioengineering exception must advance engineering knowledge.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "taiwan-nstc-research-scholar-2027",
@@ -1998,7 +1999,9 @@ export const publicCatalog:Grant[] = [
   "amount": "Approved research/personnel expenses, economy travel and eligible benefits; award assessed individually",
   "eligibility": "Eligible Taiwan institution applies. Overseas recruits need qualifying recent research and at least one year of continuous overseas institutional service. Full-time scholar duties and formal leave/sabbatical/resignation evidence are required. Regular Taiwan appointments, other NSTC PI eligibility/awards and outside work are restricted. One project per scholar per funding year; nationality is not sufficient.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
+,
+  "source": "December 13: official call notice and December 24 institutional deadline checked. Detailed rules PDF and legal page were unavailable; confirm earlier host routing and current legal terms."
 },
 {
   "id": "olcf-discretionary",
@@ -2033,7 +2036,7 @@ export const publicCatalog:Grant[] = [
   "amount": "Typical Frontier request: 15,000–20,000 node-hours; allocation size is reviewed, not guaranteed",
   "eligibility": "PI, project and institutional agreements plus export-control/personnel-access checks apply. Student participation is through an approved PI project. Confirm institutional and individual access requirements before planning use.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "psc-neocortex",
@@ -2069,7 +2072,7 @@ export const publicCatalog:Grant[] = [
   "amount": "No-cost allocation for eligible nonproprietary work; no cash funding",
   "eligibility": "Researchers/educators at US academic or nonprofit research institutions. Postdocs can be PI; graduate, undergraduate and high-school students cannot. Students participate under an eligible advisor, even if they qualify as PI for other ACCESS resources. Check model/software compatibility.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "nsf-future-core",
@@ -2103,7 +2106,7 @@ export const publicCatalog:Grant[] = [
   "amount": "Maximum US$1 million / 4 years; typical projects US$150,000–250,000 per year over 3–4 years",
   "eligibility": "Eligible US higher-education institutions, research nonprofits and Tribal Nations. A person may appear as PI, co-PI or senior/key personnel on no more than two Future CoRe proposals in any consecutive 12-month period. Check all team members; organisational submissions are not limited.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "cloudbank-access",
@@ -2140,7 +2143,7 @@ export const publicCatalog:Grant[] = [
   "amount": "Per-year ceilings: Explore US$10,000; Discover US$37,500; Accelerate or Maximize US$75,000 of cloud resources",
   "eligibility": "US institutional research and ACCESS eligibility apply. Graduate PIs can use Explore/Discover with advisor support; undergraduates and larger-tier student projects require a qualified PI. Requests need provider cost estimates and lead CVs (three pages maximum). Allocation and GPU availability require approval; Oracle remains an estimated future addition.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "nih-cloud-lab",
@@ -2170,7 +2173,7 @@ export const publicCatalog:Grant[] = [
   "amount": "US$500 in cloud credits for up to 90 days; AWS, Google Cloud or Microsoft Azure",
   "eligibility": "NIH staff/contractors and NIH-affiliated researchers or students. Those seeking NIH funding without an active award must confirm eligibility with the programme. Returning participants may try another provider. Restricted to public or non-sensitive data and training/prototyping; production research is excluded.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "nebius-phd-fellowship-2027",
@@ -2196,15 +2199,15 @@ export const publicCatalog:Grant[] = [
   "studentAccess": "check",
   "deadline": "2027-01-15",
   "deadlineType": "date",
-  "deadlineNote": "January 15, 2027; cutoff hour and time zone remain unpublished. One thesis-advisor letter is required. Confirm first-year eligibility and internship location because official pages differ. The application form marks a cover letter required although its prose calls it optional; the research proposal field specifies at most 1,500 words, excluding references and tables.",
+  "deadlineNote": "January 15, 2027; cutoff hour/time zone unpublished. One thesis-advisor letter is required. The form requires a cover letter despite optional prose; research proposal maximum 1,500 words excluding references/tables. Confirm degree stage, internship location and interview timing because official pages differ.",
   "url": "https://nebius.com/phd-fellowship-program",
   "relatedSources": [{"label":"Application agrees on January 15 and one advisor letter; other conditions differ","url":"https://careers.nebius.com/job?board=nebius_phd_fellowship&gh_jid=5016273101"}],
   "amount": "Up to $120,000 including the mandatory 3-month internship; 9-month fellowship September 2027–May 2028. Confirm award currency and payment terms.",
   "eligibility": "Full-time PhD enrolment throughout the award, research fit and a mandatory internship are required; concurrent fellowships are excluded. One thesis-advisor letter is required. The programme FAQ requires entry into year two, while the application welcomes first-years; remote/on-site internship descriptions also differ. Confirm degree stage, internship location and work authorisation.",
   "reason": "",
-  "checked": "2026-12-08"
+  "checked": "2026-12-13"
 ,
-  "source": "December 8: programme and live application read. Application additionally lists confidential computing and agent security, but still refers to three core research areas; confirm scope for a security-focused proposal."
+  "source": "December 13: programme and application checked. Application also lists confidential/verifiable computing and agentic-system security, despite references to three headline areas. Interviews are late January in the application versus February on the programme page."
 },
 {
   "id": "taiwan-daad-summer-2027",
@@ -2243,7 +2246,9 @@ export const publicCatalog:Grant[] = [
   "amount": "NT$70,000 travel and NT$5,000 insurance; approximately €1,000/month DAAD living support, subject to programme rules",
   "eligibility": "ROC citizens with Taiwan household registration, enrolled in an eligible Taiwan master’s or PhD programme throughout the July–August/September 2027 visit. Requires German host acceptance and CEFR B2+ language evidence from the preceding three years. No language/area studies or overlapping government overseas-study subsidy. June 21–25 Taipei German course required unless the proficiency waiver is approved. Overseas-only enrolment does not qualify.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
+,
+  "source": "December 13: official call notice and January 25 Taiwan deadline checked. Detailed attachment was unavailable; confirm household-registration, language and course conditions with the current full call."
 },
 {
   "id": "nsf-ai-datasets-2027",
@@ -2271,7 +2276,7 @@ export const publicCatalog:Grant[] = [
   "amount": "Impact up to US$2 million; Flagship up to US$5 million, each up to 3 years. Planning grants up to US$200,000.",
   "eligibility": "Eligible US organizations; no extra PI or proposal-count limits. Existing datasets required. Multi-organization projects use one lead with subawards. Planning proposals follow PAPPG.",
   "reason": "",
-  "checked": "2026-12-06",
+  "checked": "2026-12-13",
   "relatedSources": [
     {
       "label": "NSF programme page explicitly lists November 3, 2027",
@@ -2303,7 +2308,7 @@ export const publicCatalog:Grant[] = [
   ],
   "audience": "faculty",
   "support": "Grant",
-  "checked": "2026-12-06",
+  "checked": "2026-12-13",
   "reason": "",
   "institutionCountry": "US",
   "relatedSources": []
@@ -2341,7 +2346,7 @@ export const publicCatalog:Grant[] = [
   "amount": "One year, potentially renewable by mutual agreement; amount unpublished.",
   "eligibility": "PhD after September 2025 or before the start date; resident IBM Yorktown Heights appointment. CV, dissertation abstract, 2–3-page research statement and three or more references including thesis advisor. Confirm work authorisation; no nationality entitlement inferred.",
   "reason": "",
-  "checked": "2026-12-08"
+  "checked": "2026-12-13"
 },
 {
   "id": "simons-software-faculty-2027",
@@ -2373,7 +2378,7 @@ export const publicCatalog:Grant[] = [
   "amount": "Salary support for five years (100% for two, 50% for three), US$50,000 yearly research allowance and permitted indirects.",
   "eligibility": "Requires a PhD in mathematics, astronomy or theoretical physics; related fields may qualify for comparably sophisticated basic-science computational work. Demonstrated scientific-software leadership and a new non-term-limited faculty position with PI status at a US PhD-granting institution are required. Position must begin by September 1, 2028; teaching/departmental computation support cannot exceed 50%. An existing position alone does not qualify.",
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "mozilla-fellowship-2027",
@@ -2421,7 +2426,7 @@ export const publicCatalog:Grant[] = [
     }
   ],
   "reason": "",
-  "checked": "2026-12-08"
+  "checked": "2026-12-13"
 },
 {
   "id": "noaa-cpo-ml-2027",
@@ -2456,7 +2461,7 @@ export const publicCatalog:Grant[] = [
     }
   ],
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "kimi-for-science-2026",
@@ -2482,24 +2487,15 @@ export const publicCatalog:Grant[] = [
   "support": "Compute",
   "deadline": "2026-12-08",
   "deadlineType": "date",
-  "deadlineNote": "Apply by December 8, 2026 for the first cohort. The provider has not published a cutoff hour or time zone. Further cohorts are planned without announced dates; this first cutoff is not a recurring review batch.",
+  "deadlineNote": "Closed: the first-cohort deadline was December 8, 2026. No extension, cutoff hour/time zone or dated next cohort is verified. Planned later cohorts do not reopen this round.",
   "url": "https://www.kimi.ai/news/kimi-for-science-program",
   "amount": "Up to $20,000 API credits in the English call; CNY150,000 in the Chinese call. Currency and platform terms need confirmation.",
   "eligibility": "Research teams need a concrete task, data/workflow description, planned Kimi use and evaluation approach. The call does not resolve applicant-country restrictions, independent student eligibility, credit validity or regional account requirements. Applicants must confirm these directly; international API availability does not by itself establish award eligibility.",
-  "relatedSources": [
-    {
-      "label": "Chinese programme announcement",
-      "url": "https://www.kimi.com/news/kimi-for-science-program"
-    },
-    {
-      "label": "API region and account support",
-      "url": "https://www.kimi.ai/help/kimi-api/api-troubleshooting"
-    }
-  ],
+  "relatedSources": [{"label":"Chinese programme announcement","url":"https://www.kimi.com/news/kimi-for-science-program"},{"label":"API region and account support","url":"https://www.kimi.ai/help/kimi-api/api-troubleshooting"},{"label":"Official English news index","url":"https://www.kimi.ai/news/"}],
   "reason": "",
-  "checked": "2026-12-08"
+  "checked": "2026-12-13"
 ,
-  "source": "December 8: the official call still lists December 8 for the first cohort. No extension, cutoff hour, time zone or confirmed US applicant eligibility is published."
+  "source": "December 13: official English news index and Chinese call retain December 8. The detailed English page was unavailable; region eligibility and currency/account terms remain unconfirmed."
 },
 {
   "id": "openai-academic-researchers",
@@ -2541,7 +2537,7 @@ export const publicCatalog:Grant[] = [
     }
   ],
   "reason": "",
-  "checked": "2026-12-08"
+  "checked": "2026-12-13"
 },
 {
   "id": "openai-rosalind-academic",
@@ -2570,7 +2566,7 @@ export const publicCatalog:Grant[] = [
   "deadlineNote": "Applications currently open with no published fixed deadline or promised review time. Lab approval and trusted-access verification are required.",
   "url": "https://openai.com/index/introducing-the-rosalind-academic-plan/",
   "amount": "Up to 30 Business Standard seats for 12 months; no API-credit allocation",
-  "eligibility": "US university life-science labs apply through their PI or designated lab lead. Institutional .edu/.org email, US account/access, lab/identity checks and an institution-designated trained biosafety contact are required. Members use emails on the approved institutional domain. Students access the plan through an approved lab; independent or commercial applicants are not eligible. Institutions with an existing Enterprise agreement use their institutional route. Confirm payment-card requirements and any charges after the promotional period.",
+  "eligibility": "For US university life-science labs led by a PI or designated lab lead, with institutional email, US access, lab verification and a designated trained biosafety contact. Members require approved-domain emails; students join through the lab. A university with ChatGPT Edu must use its existing workspace; Enterprise agreements follow institutional access processes. A payment card and separate trusted-access activation are required. Confirm post-promotion billing.",
   "relatedSources": [
     {
       "label": "Lab eligibility and terms",
@@ -2582,7 +2578,7 @@ export const publicCatalog:Grant[] = [
     }
   ],
   "reason": "",
-  "checked": "2026-12-08"
+  "checked": "2026-12-13"
 },
 {
   "id": "nsf-nserc-ai-quantum",
@@ -2619,14 +2615,14 @@ export const publicCatalog:Grant[] = [
     }
   ],
   "reason": "",
-  "checked": "2026-12-06"
+  "checked": "2026-12-13"
 },
 {
   "id": "anthropic-team-scientists",
   "title": "Claude Team Plan for Scientists",
   "agency": "Anthropic",
   "code": "Verified research groups · limited promotional availability",
-  "summary": "Discounted Claude Team seats for academic and nonprofit research groups, with a separately claimable monthly API-credit benefit.",
+  "summary": "Limited Claude Team scientist promotion; several computing and ML disciplines have reached capacity.",
   "tags": [
     "Statistics",
     "Mathematics",
@@ -2646,10 +2642,10 @@ export const publicCatalog:Grant[] = [
   "support": "Compute",
   "deadline": "",
   "deadlineType": "unknown",
-  "deadlineNote": "No fixed deadline. Promotional places are limited and may close at any time; remaining availability and final pricing are confirmed only after verification. Reviews typically take 5–7 business days, not a submission deadline.",
+  "deadlineNote": "No fixed closing date. Promotional capacity is exhausted for Computer Science, AI/ML, Data Science and Informatics, and Software, Computer and Electrical Engineering labs. Other lab classifications require verification; availability is not guaranteed.",
   "url": "https://claude.com/programs/team-plan-for-scientists",
   "amount": "Advertised promotion: Standard seats US$0/month; optional Premium seats US$15/month for 12 months, 1–25 seats per group. Current API benefit: US$20 per Standard or US$100 per Premium seat monthly, pooled up to US$500.",
-  "eligibility": "PIs or equivalent at accredited universities or nonprofit research institutes in natural sciences, mathematics, computer science, engineering and related fields may apply in supported regions. One plan per lab; verified PIs can invite postdocs and graduate students. Commercial teams are excluded. Confirm institutional agreements first. The seat offer requires a payment method and renews at then-current pricing after the promotional period; 90 days of inactivity can end the promotion. Monthly API credits require seven days on an eligible plan and an authorised owner linking one Console organisation; unused credits expire each billing cycle. Extra usage is separate, and the seat promotion does not discount API rates.",
+  "eligibility": "PIs or equivalent at accredited universities or nonprofit research institutes in natural sciences, mathematics, computer science, engineering and related fields may apply in supported regions. One plan per lab; verified PIs can invite postdocs and graduate students. Commercial teams are excluded. Confirm institutional agreements first. The seat offer requires a payment method and renews at then-current pricing after the promotional period; 90 days of inactivity can end the promotion. Monthly API credits require seven days on an eligible plan and an authorised owner linking one Console organisation; unused credits expire each billing cycle. Extra usage is separate, and the seat promotion does not discount API rates. The published capacity exclusions apply even when a lab otherwise meets the programme criteria. The provider must verify the lab’s actual discipline, including mathematics/statistics classifications.",
   "relatedSources": [
     {
       "label": "Scientist eligibility and seat FAQ",
@@ -2669,6 +2665,70 @@ export const publicCatalog:Grant[] = [
     }
   ],
   "reason": "",
-  "checked": "2026-12-08"
+  "checked": "2026-12-13"
+}
+,
+{
+  "id": "simons-targeted-mps",
+  "title": "Targeted Grants in Mathematics & Physical Sciences",
+  "agency": "Simons Foundation",
+  "code": "Rolling letter of intent",
+  "summary": "Supports ambitious theoretical mathematics, physics and computer science projects considered individually.",
+  "tags": [
+    "Mathematics",
+    "Theoretical computer science",
+    "Statistics",
+    "Machine learning"
+  ],
+  "collections": [
+    "ml"
+  ],
+  "audience": "faculty",
+  "support": "Grant",
+  "deadline": "",
+  "deadlineType": "rolling",
+  "deadlineNote": "Required LOIs are accepted at any time. Decisions are expected within four months. Full proposals are invited only; their deadline is specified in the invitation and is at least three months after LOI approval.",
+  "url": "https://www.simonsfoundation.org/funding/targeted-grants-in-mps/",
+  "amount": "Flexible budget with no assumed funding level; up to five years, plus allowable indirect costs up to 20%",
+  "eligibility": "PIs and co-investigators must hold tenured, tenure-track or equivalent positions at eligible educational institutions or independent research centers throughout the award. No department or citizenship restriction. For-profit institutions and funded national-lab investigators are excluded; China/Hong Kong institutional restrictions apply.",
+  "reason": "",
+  "relatedSources": [
+    {
+      "label": "LOI and full-proposal instructions",
+      "url": "https://www.simonsfoundation.org/funding/targeted-grants-in-mps/how-to-apply/"
+    }
+  ],
+  "checked": "2026-12-13"
+}
+,
+{
+  "id": "amd-developer-cloud",
+  "title": "AMD Developer Cloud Evaluation Credits",
+  "agency": "AMD",
+  "code": "Short GPU trial · payment card required",
+  "summary": "Discretionary GPU evaluation credits for ML/AI developers and open-source contributors.",
+  "tags": [
+    "Machine learning",
+    "GPU",
+    "ROCm",
+    "Open source"
+  ],
+  "collections": [
+    "industry",
+    "compute",
+    "ml",
+    "students"
+  ],
+  "audience": "both",
+  "support": "Compute",
+  "studentAccess": "check",
+  "deadline": "",
+  "deadlineType": "unknown",
+  "deadlineNote": "No fixed closing date. Approved credits normally appear within three business days and expire ten days after deposit.",
+  "url": "https://www.amd.com/en/developer/resources/cloud-access.html",
+  "amount": "Initial 25 MI300X GPU hours, approximately US$50, if approved; no cash award",
+  "eligibility": "Qualified developers use the linked cloud provider and need a valid payment card. Approval and availability are discretionary. Credits cover MI300X usage, excluding storage and backups. Powered-off instances continue consuming credit or incurring charges until destroyed. Check current billing terms before use.",
+  "reason": "",
+  "checked": "2026-12-13"
 }
 ];
