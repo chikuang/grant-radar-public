@@ -48,3 +48,23 @@ test('topic, search terms, audience and support intersect without setup',()=>{
   assert.ok(!matches(g,'agency','industry','',''));
   assert.ok(!matches({...g,audience:'students'},'','','faculty',''));
 });
+
+test('logo matching uses a reviewed local file or leaves the name alone', async () => {
+  const {funderLogo} = await load('lib/funders.ts');
+  assert.equal(funderLogo('NIH'), './funders/nih.svg');
+  assert.equal(funderLogo('NIH STRIDES'), funderLogo('NIH'));
+  assert.equal(funderLogo('NVIDIA'), './funders/nvidia.ico');
+  assert.equal(funderLogo('NSF / NIH'), funderLogo('NSF'));
+  assert.equal(funderLogo('Unknown'), undefined);
+  assert.equal(funderLogo('NIH lookalike'), undefined);
+  assert.equal(funderLogo('constructor'), undefined);
+  const notices = readFileSync('FUNDER_LOGOS.md','utf8');
+  for (const {agency} of publicCatalog) {
+    const logo = funderLogo(agency);
+    if (!logo) continue;
+    assert.match(logo,/^\.\/funders\/[a-z0-9-]+\.(png|svg|ico|webp|jpeg)$/);
+    const path = 'public/' + logo.slice(2);
+    assert.ok(readFileSync(path).length > 0);
+    assert.ok(notices.includes('(' + path + ')'));
+  }
+});

@@ -4,6 +4,7 @@ import {ArrowDown, ArrowUp, ArrowUpDown, ArrowUpRight, ChevronDown, Search, X} f
 import {publicCatalog} from './lib/catalog';
 import {collections, type Grant} from './lib/grants';
 import {classify, compareRows, cutoff, matches, statuses, type Column, type Filter, type Row} from './lib/list';
+import {funderLogo} from './lib/funders';
 import './app/list.css';
 
 const reviewed = publicCatalog.map(g => g.checked).sort().at(-1)!;
@@ -47,9 +48,16 @@ function Deadline({grant:g,status,days}:Row) {
 function Entry({row,open,toggle}:{row:Row;open:boolean;toggle:()=>void}) {
   const g = row.grant;
   const id = 'grant-'+g.id;
+  const logo = funderLogo(g.agency);
   return <tbody id={id} className={open?'expanded':''}>
     <tr className="listing" onClick={e => {if (!(e.target as Element).closest('a,button')) toggle();}}>
-      <td className="agency">{g.agency}</td>
+      <td className="agency">
+        <span className="funder">
+          {logo && <img src={logo} width="32" height="32" alt="" loading="lazy" decoding="async"
+            onError={event => {event.currentTarget.hidden = true;}}/>}
+          <span>{g.agency}</span>
+        </span>
+      </td>
       <td className="program">
         <a href={g.url} target="_blank" rel="noopener noreferrer">{g.title} <ArrowUpRight size={14} aria-hidden/></a>
       </td>

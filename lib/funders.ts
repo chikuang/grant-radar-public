@@ -1,0 +1,51 @@
+// Exact catalogue labels only. Joint calls use a single lead mark.
+// Source URLs are recorded in FUNDER_LOGOS.md.
+const marks = new Map<string, string>([
+  ['AMD', 'amd.svg'],
+  ['AWS', 'aws.svg'],
+  ['Alliance', 'alliance.svg'],
+  ['Amazon', 'amazon.svg'],
+  ['Anthropic', 'anthropic.png'],
+  ['Argonne National Laboratory', 'argonne.svg'],
+  ['Chameleon', 'chameleon.ico'],
+  ['CloudBank / NSF ACCESS', 'cloudbank.png'],
+  ['Cohere', 'cohere.png'],
+  ['Digital Research Alliance of Canada', 'alliance.svg'],
+  ['Google', 'google.svg'],
+  ['Hugging Face', 'hugging-face.svg'],
+  ['IBM Research', 'ibm.svg'],
+  ['Lambda', 'lambda.svg'],
+  ['Microsoft', 'microsoft.svg'],
+  ['Microsoft Research', 'microsoft.svg'],
+  ['Mitacs', 'mitacs.webp'],
+  ['Moonshot AI / Kimi', 'kimi.png'],
+  ['Mozilla Foundation', 'mozilla.svg'],
+  ['NAIRR', 'nairr.png'],
+  ['NCHC', 'nchc.ico'],
+  ['NCTS', 'ncts.png'],
+  ['NIH', 'nih.svg'],
+  ['NIH STRIDES', 'nih.svg'],
+  ['NOAA Climate Program Office', 'noaa.png'],
+  ['NSERC', 'nserc.png'],
+  ['NSERC / CIHR / SSHRC', 'nserc.png'],
+  ['NSF', 'nsf.png'],
+  ['NSF / NIH', 'nsf.png'],
+  ['NSF / NSERC', 'nsf.png'],
+  ['NSF ACCESS', 'access.svg'],
+  ['NSTC', 'nstc.png'],
+  ['NSTC / DAAD', 'nstc.png'],
+  ['NVIDIA', 'nvidia.ico'],
+  ['Nebius', 'nebius.png'],
+  ['Oak Ridge Leadership Computing Facility', 'olcf.png'],
+  ['OpenAI', 'openai.png'],
+  ['Oracle', 'oracle.ico'],
+  ['Pittsburgh Supercomputing Center', 'psc.jpeg'],
+  ['Simons Foundation', 'simons.png'],
+  ['Swiss AI Initiative', 'swiss-ai.png'],
+  ['myresearchcloud.ca', 'myresearchcloud.webp'],
+]);
+
+export function funderLogo(agency: string) {
+  const file = marks.get(agency);
+  return file ? './funders/' + file : undefined;
+}

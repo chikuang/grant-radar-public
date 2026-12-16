@@ -23,7 +23,11 @@ npm run build
 
 The list uses `main.tsx`, `app/list.css`, `lib/list.ts` and the independent public directory in `lib/catalog.ts`. Update programme facts from official sources. Keep each optional short `amountLabel` consistent with the full `amount`. Update verification dates only for substantive checks. Preserve stable IDs. Never include profiles, personal research-fit explanations, campus shortlists, notes, exports, credentials or backend files.
 
-Commit the source and generated `docs/` together. GitHub Pages serves `main:/docs`. The same relative-path build supplies the personal website's `static/grant-radar/` and the generated site's `grant-radar/`. Copy just the generated index, referenced assets, favicon and mascot. Keep the list public and read-only on both URLs.
+Commit the source and generated `docs/` together. GitHub Pages serves `main:/docs`. The same relative-path build supplies the personal website's `static/grant-radar/` and the generated site's `grant-radar/`. Copy the generated index, referenced assets, `funders/` directory, favicon and mascot. Keep the list public and read-only on both URLs.
+
+## Funder logos
+
+The list reads local files in `public/funders/`. Add verified logo files there, register exact catalogue labels in `lib/funders.ts` and record sources in [FUNDER_LOGOS.md](FUNDER_LOGOS.md). Unknown funders and unavailable images show only the funder name.
 
 ## License and attribution
 
