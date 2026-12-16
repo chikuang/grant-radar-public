@@ -65,3 +65,15 @@ export function cutoff(g:Grant) {
   if (/5 pm.*local time/i.test(g.deadlineNote)) return '5 pm institution local';
   return 'Check cutoff';
 }
+
+// Keep the two sections separate even when the visitor sorts by funder or type.
+export function sectionsFor(rows: Row[]) {
+  const current = rows.filter(r => r.status !== 'Closed');
+  const past = rows.filter(r => r.status === 'Closed');
+  const undated = current.filter(r => r.status === 'Undated').length;
+  const title = !undated ? 'Ongoing' : undated === current.length ? 'Watchlist' : 'Ongoing & watchlist';
+  return [
+    {id:'ongoing', title, rows:current},
+    {id:'past-due', title:'Past due & closed', rows:past}
+  ].filter(section => section.rows.length);
+}

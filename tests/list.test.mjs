@@ -68,3 +68,16 @@ test('logo matching uses a reviewed local file or leaves the name alone', async 
     assert.ok(notices.includes('(' + path + ')'));
   }
 });
+
+test('sorting never mixes expired entries into the current section and filters remove empty sections',async()=>{
+  const {sectionsFor}=await load('lib/list.ts');
+  const mixed=['Closed','Upcoming','Closed','Rolling','Undated'].map(status=>({status}));
+  const [current,past]=sectionsFor(mixed);
+  assert.deepEqual(current.rows,[mixed[1],mixed[3],mixed[4]]);
+  assert.deepEqual(past.rows,[mixed[0],mixed[2]]);
+  assert.equal(sectionsFor([mixed[0]])[0].id,'past-due');
+  assert.equal(sectionsFor([mixed[4]])[0].title,'Watchlist');
+  assert.equal(sectionsFor([]).length,0);
+  assert.equal(sectionsFor([classify(fixed,new Date('2026-12-18T07:58Z'))])[0].id,'ongoing');
+  assert.equal(sectionsFor([classify(fixed,new Date('2026-12-18T07:59Z'))])[0].id,'past-due');
+});

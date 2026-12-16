@@ -2,6 +2,8 @@
 
 [Browse the funding list](https://chikuang.github.io/grant-radar-public/) · [Personal website mirror](https://chikuang.github.io/grant-radar/)
 
+The green **Ongoing & watchlist** section includes upcoming and rolling opportunities plus undated entries marked for confirmation. The rose **Past due & closed** section keeps expired calls and confirmed closures separate, even when sorting or searching. Use `#ongoing` and `#past-due` for direct links. Last Update is the build date in New York. Each programme retains its own source review date.
+
 Both addresses serve the same public list of grants, fellowships, research awards and computing resources. Search by funder, programme or topic. Filter by deadline status, topic, support type and audience. Select a heading to sort, a programme title to visit the official page or the row arrow for eligibility, award terms and timing. A link ending in `#grant=PROGRAM_ID` opens the corresponding row.
 
 Dates with a known time zone use the funder's local clock. Dates without a verified time remain visible through the indicated day. For institution-local deadlines, check the time zone of the submitting institution. Review batches, paused programmes and routes requiring an inquiry do not receive artificial deadlines.

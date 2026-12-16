@@ -1,13 +1,13 @@
 import {useEffect, useMemo, useState, type ReactNode} from 'react';
 import {createRoot} from 'react-dom/client';
-import {ArrowDown, ArrowUp, ArrowUpDown, ArrowUpRight, ChevronDown, Search, X} from 'lucide-react';
+import {Archive, CalendarDays, ArrowDown, ArrowUp, ArrowUpDown, ArrowUpRight, ChevronDown, Search, X} from 'lucide-react';
 import {publicCatalog} from './lib/catalog';
 import {collections, type Grant} from './lib/grants';
-import {classify, compareRows, cutoff, matches, statuses, type Column, type Filter, type Row} from './lib/list';
+import {classify, compareRows, cutoff, matches, sectionsFor, statuses, type Column, type Filter, type Row} from './lib/list';
 import {funderLogo} from './lib/funders';
 import './app/list.css';
 
-const reviewed = publicCatalog.map(g => g.checked).sort().at(-1)!;
+declare const __LAST_UPDATE__: string;
 const types = [...new Set(publicCatalog.map(g => g.support))].sort();
 const format = new Intl.DateTimeFormat('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
 const date = (d:string) => format.format(new Date(d.slice(0,10)));
@@ -103,12 +103,16 @@ function List() {
     const timer = setInterval(refresh,30000);
     window.addEventListener('focus',refresh);
     if (initial) document.getElementById('grant-'+initial)?.scrollIntoView({block:'center'});
+    else if (['#ongoing','#past-due'].includes(location.hash)) {
+      document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    }
     return () => {clearInterval(timer); window.removeEventListener('focus',refresh);};
   },[]);
   const rows = useMemo(() => publicCatalog.map(g => classify(g,now)),[now]);
   const pool = rows.filter(r => matches(r.grant,query,topic,audience,support));
   const group = (key:Filter) => key==='All'?pool:pool.filter(r => r.status===key);
   const shown = group(status).sort((a,b) => compareRows(a,b,column,reverse));
+  const sections = sectionsFor(shown);
   function reset() {
     search(''); setTopic(''); setAudience(''); setSupport(''); filter('All');
     sortBy('deadline'); setReverse(false); expand(undefined);
@@ -126,7 +130,10 @@ function List() {
     <header>
       <img width="76" height="76" alt="" src="./grant-radar-kawaii.png"/>
       <div><h1>Grant Radar</h1><p>Research grants, fellowships and computing resources</p></div>
-      <span className="updated">Last review <time dateTime={reviewed}>{date(reviewed)}</time></span>
+      <div className="credit">
+        <div>Built by <a href="https://chikuang.github.io/#home">Chi-Kuang Yeh</a></div>
+        <div>Assistant Professor in Statistics, Georgia State University</div>
+      </div>
     </header>
     <section aria-label="Filter opportunities">
       <div className="filters">
@@ -146,17 +153,35 @@ function List() {
         </FilterMenu>
       </div>
       <div className="groups" role="group" aria-label="Deadline status">
-        {statuses.map(k=><button key={k} aria-pressed={status===k} onClick={()=>filter(k)}>{k} <span>{group(k).length}</span></button>)}
+        {statuses.map(k=><button key={k} data-filter={k} aria-pressed={status===k} onClick={()=>filter(k)}>{k==='Closed'?'Past due':k} <span>{group(k).length}</span></button>)}
+        <span className="updated">Last Update <time dateTime={__LAST_UPDATE__}>{date(__LAST_UPDATE__)}</time></span>
         {(query||topic||audience||support||status!=='All'||column!=='deadline'||reverse) && <button className="reset" onClick={reset}>Reset</button>}
       </div>
     </section>
     <div role="status" className="sr">{shown.length} opportunities</div>
-    <table aria-label="Funding opportunities">
-      <colgroup><col/><col/><col/><col/><col/><col/></colgroup>
-      <thead><tr>{heading('agency')}{heading('title')}{heading('support')}<th scope="col">Funding</th>{heading('deadline')}<th scope="col"><span className="sr">Details</span></th></tr></thead>
-      {shown.map(row => <Entry key={row.grant.id} row={row} open={open===row.grant.id}
-        toggle={() => expand(open===row.grant.id?undefined:row.grant.id)}/>)}
-    </table>
+    {sections.map(section => {
+      const past = section.id === 'past-due';
+      const Icon = past ? Archive : CalendarDays;
+      const other = sections.find(item => item !== section);
+      return <section key={section.id} className="funding-section" id={section.id}
+        aria-labelledby={section.id+'-title'}>
+        <div className="section-bar">
+          <h2 id={section.id+'-title'}><Icon size={18} aria-hidden/>{section.title}
+            <span>{section.rows.length}</span>
+          </h2>
+          {other && <a href={'#'+other.id}>
+            {past ? <><ArrowUp size={14} aria-hidden/>{other.title.split(' & ')[0]}</> :
+              <>Past due<ArrowDown size={14} aria-hidden/></>}
+          </a>}
+        </div>
+        <table aria-labelledby={section.id+'-title'}>
+          <colgroup><col/><col/><col/><col/><col/><col/></colgroup>
+          <thead><tr>{heading('agency')}{heading('title')}{heading('support')}<th scope="col">Funding</th>{heading('deadline')}<th scope="col"><span className="sr">Details</span></th></tr></thead>
+          {section.rows.map(row => <Entry key={row.grant.id} row={row} open={open===row.grant.id}
+            toggle={() => expand(open===row.grant.id?undefined:row.grant.id)}/>)}
+        </table>
+      </section>;
+    })}
     {!shown.length && <p className="empty">No matches. <button onClick={reset}>Show all opportunities</button></p>}
     <footer>Check eligibility and deadlines on the funder’s website. <a href="#top">Back to top ↑</a></footer>
   </main>;
