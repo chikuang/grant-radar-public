@@ -22,7 +22,7 @@ header p { margin-top:5px; color:var(--soft) }
 .credit a { font-weight:650; font-size:15px }
 .updated { margin-left:auto; font-size:13px; color:var(--soft) }
 .updated time { font-weight:600; margin-left:3px; color:#34483f }
-.filters { display:grid; grid-template-columns: minmax(0,1fr) 172px 166px 145px; gap:10px }
+.filters { display:grid; grid-template-columns: minmax(0,1fr) 152px 166px 165px 138px; gap:10px }
 .search,.chooser { display:flex; align-items:center; height:44px; border:1px solid #cfd8d3; border-radius:9px; background:white }
 .search { gap:10px; padding:0 13px; color:#687972 }
 .search input { width:100%; min-width:0; height:100%; outline:none; color:var(--ink) }
@@ -89,6 +89,9 @@ tbody { scroll-margin-top:55px }
 .funder { display:flex; align-items:center; gap:10px; line-height:1.35 }
 .funder img { flex:none; object-fit:contain }
 .program a { font-weight:620; font-size:15px; line-height:1.4 }
+.route { display:block; margin-top:3px; color:var(--soft); font-size:12px; line-height:1.4 }
+.overseas { display:flex; align-items:center; gap:9px; font-size:14px; margin-top:14px; color:var(--ink); cursor:pointer }
+.overseas input { accent-color:var(--green); width:16px; height:16px; flex:none; margin:0 }
 .program svg { color:#659487 }
 .type span,.status { display:inline-block; font-size:12px; font-weight:560; line-height:1.35; padding:4px 8px; border-radius:6px; color:#316553; background:#e6f3eb }
 [data-kind="Fellowship"],[data-kind="Scholarship"] { color:#674993!important; background:#f1ebfa!important }
@@ -117,7 +120,9 @@ dt { font-weight:600 }
 footer { margin:20px 0 }
 @media(max-width:1000px) {
   main { width:95% }
-  .filters { grid-template-columns:minmax(0,1fr) 143px 146px 126px }
+  .filters { grid-template-columns:repeat(4,minmax(0,1fr)) }
+  .search { grid-column:1/-1 }
+  .groups { flex-wrap:wrap }
   th,td { padding-left:6px; padding-right:6px }
   th:first-child,td:first-child { padding-left:12px }
   col:nth-child(6) { width:39px }
@@ -144,7 +149,7 @@ footer { margin:20px 0 }
   .section-bar h2 { font-size:15px; gap:6px }
   .section-bar a { font-size:12px }
   .updated { font-size:12px }
-  .filters { grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px }
+  .filters { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px }
   .search { grid-column:1/-1; font-size:16px }
   .search input { font-size:16px }
   .chooser { height:39px; font-size:13px }

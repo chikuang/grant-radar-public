@@ -46,11 +46,13 @@ export function compareRows(a:Row,b:Row,column:Column,reverse:boolean) {
   return a.grant.agency.localeCompare(b.grant.agency) || a.grant.title.localeCompare(b.grant.title);
 }
 
-export function matches(g:Grant, query:string, collection:string, audience:string, support:string) {
+export function matches(g:Grant, query:string, collection:string, audience:string, support:string, region='', overseas=false) {
+  if (region && !g.collections.includes(region)) return false;
+  if (overseas && !g.overseasFaculty) return false;
   if (collection && !g.collections.includes(collection)) return false;
   if (audience && g.audience !== 'both' && g.audience !== audience) return false;
   if (support && g.support !== support) return false;
-  const text = [g.title,g.agency,g.code,g.support,g.summary,...g.tags,...g.collections].join(' ').toLowerCase();
+  const text = [g.title,g.agency,g.code,g.support,g.summary,g.route,...g.tags,...g.collections].join(' ').toLowerCase();
   return query.toLowerCase().trim().split(/\s+/).every(word => text.includes(word));
 }
 
@@ -61,6 +63,7 @@ export function cutoff(g:Grant) {
     const zone = g.deadlineTimezone || '';
     return (+hour % 12 || 12)+':'+minute+(+hour>=12?' pm ':' am ')+(zones[zone] || zone);
   }
+  if (g.cutoffLabel) return g.cutoffLabel;
   if (g.deadlineTimezone === 'Asia/Taipei') return 'Taiwan · check time';
   if (/5 pm.*local time/i.test(g.deadlineNote)) return '5 pm institution local';
   return 'Check cutoff';

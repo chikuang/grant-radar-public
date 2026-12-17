@@ -23,7 +23,9 @@ npm test
 npm run build
 ```
 
-The list uses `main.tsx`, `app/list.css`, `lib/list.ts` and the independent public directory in `lib/catalog.ts`. Update programme facts from official sources. Keep each optional short `amountLabel` consistent with the full `amount`. Update verification dates only for substantive checks. Preserve stable IDs. Never include profiles, personal research-fit explanations, campus shortlists, notes, exports, credentials or backend files.
+The list uses `main.tsx`, `app/list.css`, `lib/list.ts` and the independent public directory in `lib/catalog.ts`. Update programme facts from official sources. Keep each optional short `amountLabel` consistent with the full `amount`. Update verification dates only for substantive checks. Preserve stable IDs. Use public notices for regional programs. Set a short, neutral application route for Georgia and Canada. Set overseasFaculty only when a program has an identifiable path for faculty outside Canada, including a visiting, recruiting or cross-border partnership route. Keep appointment and host requirements explicit. Never include profiles, personal research-fit explanations, private shortlists, notes, exports, credentials or backend files.
+
+Regional links use `?region=georgia`, `?region=canada` and `?region=taiwan`. Add `&overseas=1` to the Canada link to show faculty routes from outside Canada. Dates with a known hour but no confirmed time zone use a date-only calendar entry and an explicit cutoffLabel requesting verification.
 
 Commit the source and generated `docs/` together. GitHub Pages serves `main:/docs`. The same relative-path build supplies the personal website's `static/grant-radar/` and the generated site's `grant-radar/`. Copy the generated index, referenced assets, `funders/` directory, favicon and mascot. Keep the list public and read-only on both URLs.
 

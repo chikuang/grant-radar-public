@@ -259,10 +259,11 @@ export const publicCatalog:Grant[] = [
   "relatedSources": [{"label":"Application and renewal rules","url":"https://support.google.com/google-cloud-higher-ed/answer/10724468?hl=en"},{"label":"Credit amounts and expiration","url":"https://support.google.com/google-cloud-higher-ed/answer/10723679?hl=en"},{"label":"Institution and country eligibility","url":"https://support.google.com/google-cloud-higher-ed/answer/10324705?hl=en"}]
 },
   {
-    "checked": "2026-12-13",
+    "checked": "2026-12-17",
     "deadline": "",
     "audience": "both",
     "support": "Compute",
+    "route": "Eligible Canadian PI or sponsor",
     "id": "alliance-compute",
     "title": "Digital Research Alliance of Canada",
     "agency": "Alliance",
@@ -293,6 +294,7 @@ export const publicCatalog:Grant[] = [
     "deadline": "2026-11-02T20:00",
     "audience": "faculty",
     "support": "Grant",
+    "route": "Eligible Canadian faculty appointment",
     "id": "nserc-discovery",
     "title": "NSERC Discovery Grants",
     "agency": "NSERC",
@@ -382,6 +384,7 @@ export const publicCatalog:Grant[] = [
     "deadline": "2026-10-19T20:00",
     "audience": "students",
     "support": "Scholarship",
+    "route": "Doctoral students · check study location",
     "id": "canada-doctoral",
     "title": "Canada Graduate Research Scholarship — Doctoral",
     "agency": "NSERC",
@@ -1286,6 +1289,7 @@ export const publicCatalog:Grant[] = [
     "institutionCountry": "US"
   },
   {
+    "route": "Eligible Canadian PI or sponsor",
     "id": "alliance-rac-2027",
     "title": "Alliance Resource Allocation Competition",
     "agency": "Digital Research Alliance of Canada",
@@ -1331,6 +1335,7 @@ export const publicCatalog:Grant[] = [
   "source": "December 13: official UBC deadline notice and Alliance access policy checked; the full RAC guide remained inaccessible. November 3 intake remains closed."
 },
   {
+    "route": "Canadian PI + funded international partner",
     "id": "nserc-alliance-international",
     "title": "Alliance International Collaboration Grants",
     "agency": "NSERC",
@@ -1424,6 +1429,7 @@ export const publicCatalog:Grant[] = [
   "source": "December 13: current Quine home/join pages did not establish a reopened fellowship. Historical fellowship/portal details remain unavailable; retain the prior substantive verification date."
 },
   {
+    "route": "Postdocs · check host and citizenship",
     "id": "canada-postdoctoral-nserc-2026",
     "title": "Canada Postdoctoral Research Award — NSERC",
     "agency": "NSERC",
@@ -1526,6 +1532,7 @@ export const publicCatalog:Grant[] = [
   "reason": ""
 },
 {
+  "route": "Master’s study in Canada",
   "id": "canada-masters-2026",
   "title": "Canada Graduate Research Scholarship — Master’s",
   "agency": "NSERC / CIHR / SSHRC",
@@ -1600,6 +1607,8 @@ export const publicCatalog:Grant[] = [
   "reason": ""
 },
 {
+  "route": "Canadian citizens may apply · check project",
+  "overseasFaculty": true,
   "id": "myresearchcloud-free",
   "title": "myresearchcloud Free Research Compute",
   "agency": "myresearchcloud.ca",
@@ -1621,15 +1630,15 @@ export const publicCatalog:Grant[] = [
   "deadline": "",
   "deadlineType": "rolling",
   "deadlineNote": "Ongoing review for 2027 applications. No fixed cutoff; at most one free lifetime allocation for up to 12 months.",
-  "url": "https://www.myresearchcloud.ca/faq",
-  "relatedSources": [{"label":"Free instance options and application","url":"https://www.myresearchcloud.ca/free-services"}],
+  "url": "https://www.myresearchcloud.ca/free-services",
+  "relatedSources": [{"label":"Eligibility FAQ","url":"https://www.myresearchcloud.ca/faq"}],
     "amountLabel": "CPU, GPU and storage for up to a year",
   "amount": "Approved CPU/GPU resources and storage, up to one year; configuration and capacity need confirmation",
-  "eligibility": "The provider lists Canadian citizens, permanent residents and students at Canadian institutions. Projects must be non-commercial Canadian research or public-interest work. Overseas applicants must confirm their project qualifies. Capacity, provider approval and terms apply; no free continuing service is promised.",
+  "eligibility": "Individual applicants can qualify as Canadian citizens, permanent residents or students conducting research in Canada. Foreign-controlled organizations are excluded. Researchers abroad should confirm the project meets the noncommercial Canadian research or public-interest rules. Priority goes to underserved applicants. Capacity and approval apply.",
   "audience": "both",
   "studentAccess": "canada",
   "support": "Compute",
-  "checked": "2026-12-13",
+  "checked": "2026-12-17",
   "reason": ""
 ,
   "source": "December 13: free-services page and FAQ checked. Their GPU configurations differ; confirm the awarded hardware. The 60% allocated figure is dated December 2, not a live availability measure."
@@ -1956,6 +1965,7 @@ export const publicCatalog:Grant[] = [
   "checked": "2026-12-13"
 },
 {
+  "route": "Trainee + home and host supervisors",
   "id": "mitacs-g7-ai-mobility",
   "title": "Globalink Research Award — G7 AI Adoption",
   "agency": "Mitacs",
@@ -2648,6 +2658,8 @@ export const publicCatalog:Grant[] = [
   "checked": "2026-12-13"
 },
 {
+  "route": "US lead + Canadian team",
+  "overseasFaculty": true,
   "id": "nsf-nserc-ai-quantum",
   "title": "NSF–NSERC AI & Quantum Collaboration",
   "agency": "NSF / NSERC",
@@ -2683,7 +2695,7 @@ export const publicCatalog:Grant[] = [
     }
   ],
   "reason": "",
-  "checked": "2026-12-13"
+  "checked": "2026-12-17"
 },
 {
   "id": "anthropic-team-scientists",
@@ -2801,5 +2813,1421 @@ export const publicCatalog:Grant[] = [
   "eligibility": "Qualified developers use the linked cloud provider and need a valid payment card. Approval and availability are discretionary. Credits cover MI300X usage, excluding storage and backups. Powered-off instances continue consuming credit or incurring charges until destroyed. Check current billing terms before use.",
   "reason": "",
   "checked": "2026-12-13"
-}
+},
+  {
+    "checked": "2026-12-17",
+    "deadline": "2027-01-13",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "gsu-faculty",
+    "title": "Faculty Internal Grants · Cycle 2",
+    "agency": "Georgia State University",
+    "code": "GSU FIG",
+    "summary": "Research, scholarship and creative projects across disciplines. Choose a tier to match the scope of the work.",
+    "tags": [
+      "Statistics",
+      "Machine learning",
+      "Research"
+    ],
+    "collections": [
+      "georgia"
+    ],
+    "deadlineType": "date",
+    "deadlineNote": "Due at 11:59 pm. Confirm the time zone in InfoReady. Projects run July 1, 2027 to June 30, 2028. A separate Cycle 1 deadline is September 8, 2027 for calendar year 2028.",
+    "url": "https://ursa.research.gsu.edu/2026/11/20/faculty-internal-grants-program-cycle-2/",
+    "amount": "Tier 1 up to US$10,000, Tier 2 up to US$20,000 and Tier 3 up to US$40,000.",
+    "eligibility": "GSU faculty. Check the tier requirements and internal approvals in InfoReady.",
+    "route": "GSU faculty",
+    "reason": "",
+    "institutionCountry": "US",
+    "deadlineTimezone": "America/New_York",
+    "cutoffLabel": "11:59 pm · check zone",
+    "amountLabel": "Up to US$40,000",
+    "relatedSources": [
+      {
+        "label": "Apply in InfoReady",
+        "url": "https://gsu.infoready4.com/#freeformCompetitionDetail/2058492"
+      },
+      {
+        "label": "Funding calendar",
+        "url": "https://ursa.research.gsu.edu/research-development/internal-grants-program/"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "gsu-resubmit",
+    "title": "Revise & Resubmit Initiative",
+    "agency": "Georgia State University",
+    "code": "GSU R&R",
+    "summary": "Reviewers and editors help revise competitive external proposals. Limited expenses may be covered with justification.",
+    "tags": [
+      "Resubmission",
+      "Proposal development"
+    ],
+    "collections": [
+      "georgia"
+    ],
+    "deadlineType": "rolling",
+    "deadlineNote": "Rolling requests. Allow time for review before the external deadline.",
+    "url": "https://ursa.research.gsu.edu/research-development/internal-grants-program/",
+    "amount": "Proposal review, editing and limited funding",
+    "eligibility": "GSU faculty with a credible path to resubmission based on feedback, scores or other evidence.",
+    "route": "GSU faculty",
+    "reason": "",
+    "institutionCountry": "US",
+    "amountLabel": "Review & limited funding",
+    "relatedSources": [
+      {
+        "label": "Apply in InfoReady",
+        "url": "https://gsu.infoready4.com/#freeformCompetitionDetail/2025297"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "gsu-conference-27",
+    "title": "Conference Grants · FY 2027",
+    "agency": "Georgia State University",
+    "code": "GSU conferences",
+    "summary": "Support for on-campus or virtual conferences hosted by Georgia State.",
+    "tags": [
+      "Conferences",
+      "Workshops"
+    ],
+    "collections": [
+      "georgia"
+    ],
+    "deadlineType": "rolling",
+    "deadlineNote": "Rolling applications for events held July 1, 2026 through June 30, 2027. The event window is separate from the application period.",
+    "url": "https://ursa.research.gsu.edu/research-development/internal-grants-program/",
+    "amount": "See the FY 2027 call in InfoReady",
+    "eligibility": "A full-time GSU faculty member must serve as primary PI.",
+    "route": "Full-time GSU lead",
+    "reason": "",
+    "institutionCountry": "US",
+    "relatedSources": [
+      {
+        "label": "Apply in InfoReady",
+        "url": "https://gsu.infoready4.com/#freeformCompetitionDetail/1997830"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "both",
+    "support": "Compute",
+    "id": "gsu-arctic",
+    "title": "ARCTIC high-performance computing",
+    "agency": "Georgia State University",
+    "code": "GSU Research Solutions",
+    "summary": "Cluster computing and storage for research, including CPU and GPU workloads.",
+    "tags": [
+      "GPU",
+      "HPC",
+      "Machine learning",
+      "Scientific computing"
+    ],
+    "collections": [
+      "georgia",
+      "compute",
+      "ml"
+    ],
+    "deadlineType": "rolling",
+    "deadlineNote": "Request access through the campus portal. Additional allocations require Research Allocation Committee approval.",
+    "url": "https://arctic.gsu.edu/about-arctic/faqs/",
+    "amount": "Limited free starter resources. Additional storage can carry charges.",
+    "eligibility": "A permanently affiliated faculty or staff PI can add students and collaborators. Instructors may request an educational allocation for a class.",
+    "route": "GSU PI or sponsored user",
+    "reason": "",
+    "institutionCountry": "US",
+    "amountLabel": "Starter compute & storage",
+    "relatedSources": [
+      {
+        "label": "Access portal",
+        "url": "https://elpis.rs.gsu.edu/"
+      },
+      {
+        "label": "Cluster",
+        "url": "https://arctic.gsu.edu/about-arctic/"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "gsu-gpl",
+    "title": "Engaged Research Competition",
+    "agency": "Georgia State University",
+    "code": "Georgia Policy Labs",
+    "summary": "Applied research and data analysis with public agencies or nonprofit organizations.",
+    "tags": [
+      "Program evaluation",
+      "Statistics",
+      "Public policy"
+    ],
+    "collections": [
+      "georgia"
+    ],
+    "deadlineType": "unknown",
+    "deadlineNote": "Next call expected in spring 2027. No submission date published.",
+    "url": "https://gpl.gsu.edu/engaged-research-competition/",
+    "amount": "Up to US$30,000 annually",
+    "eligibility": "Prior call covered GSU faculty across campuses with a recent doctorate (within ten years) or an untenured tenure-track appointment. Recheck partner and career-stage rules.",
+    "route": "GSU investigator + community partner",
+    "reason": "",
+    "institutionCountry": "US"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Compute",
+    "id": "gsu-cabi",
+    "title": "CABI Seed Grants",
+    "agency": "Georgia State University",
+    "code": "Center for Advanced Brain Imaging",
+    "summary": "Pilot neuroimaging data collection and BrainForge analyses to develop new external proposals.",
+    "tags": [
+      "MRI",
+      "Neuroscience",
+      "Biomedical",
+      "Machine learning"
+    ],
+    "collections": [
+      "georgia",
+      "compute",
+      "ml"
+    ],
+    "deadlineType": "pending",
+    "deadlineNote": "Intake on hold. Check back in spring 2027 for availability.",
+    "url": "https://cabi.gsu.edu/current-users/",
+    "amount": "Up to 20 hours of MRI time and/or BrainForge processing and analysis for up to 25 participants.",
+    "eligibility": "Full-time faculty eligible for R01-equivalent funding with insufficient existing support. Check expertise, mentoring and grant plans.",
+    "route": "GSU or Georgia Tech faculty",
+    "reason": "",
+    "institutionCountry": "US",
+    "amountLabel": "MRI time & data analysis"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "georgia-gra-exploratory",
+    "title": "Exploratory Grants",
+    "agency": "Georgia Research Alliance",
+    "code": "GRA Innovation & Entrepreneurship",
+    "summary": "Test a key technical or market question before commercializing university research.",
+    "tags": [
+      "Commercialization",
+      "Startups",
+      "Technology transfer"
+    ],
+    "collections": [
+      "georgia",
+      "industry"
+    ],
+    "deadlineType": "rolling",
+    "deadlineNote": "Exploratory requests are rolling. Confirm campus review requirements first.",
+    "url": "https://gra.org/page/1092/grants_and_loans.html",
+    "amount": "Up to US$10,000",
+    "eligibility": "Faculty at an accredited Georgia university. Start with the campus commercialization office and GRA representative.",
+    "route": "Georgia university + tech transfer",
+    "reason": "",
+    "institutionCountry": "US",
+    "relatedSources": [
+      {
+        "label": "How to apply",
+        "url": "https://gra.org/page/1094/how_to_apply.html"
+      },
+      {
+        "label": "Program eligibility",
+        "url": "https://gra.org/page/1090/innovation_and_entrepreneurship_program.html"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "georgia-gra-development",
+    "title": "Development Grants",
+    "agency": "Georgia Research Alliance",
+    "code": "GRA Innovation & Entrepreneurship",
+    "summary": "Advance technology toward licensing or a startup with measurable development milestones.",
+    "tags": [
+      "Commercialization",
+      "Technology transfer",
+      "Startups"
+    ],
+    "collections": [
+      "georgia",
+      "industry"
+    ],
+    "deadlineType": "unknown",
+    "deadlineNote": "Six cycles per fiscal year. Obtain the next submission date from the campus representative.",
+    "url": "https://gra.org/page/1092/grants_and_loans.html",
+    "amount": "US$10,000–250,000",
+    "eligibility": "Georgia university investigators work through the technology transfer office and campus GRA representative. Commercial potential is required.",
+    "route": "Georgia university + tech transfer",
+    "reason": "",
+    "institutionCountry": "US",
+    "relatedSources": [
+      {
+        "label": "How to apply",
+        "url": "https://gra.org/page/1094/how_to_apply.html"
+      },
+      {
+        "label": "Program eligibility",
+        "url": "https://gra.org/page/1090/innovation_and_entrepreneurship_program.html"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2027-02-10",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "georgia-core-28",
+    "title": "Collaborative Institutions Seed Grant · FY 2028",
+    "agency": "Georgia CORE",
+    "code": "Georgia CORE",
+    "summary": "Support for interdisciplinary cancer research across Georgia, including new collaborations.",
+    "tags": [
+      "Cancer",
+      "Biomedical",
+      "Oncology",
+      "Biostatistics"
+    ],
+    "collections": [
+      "georgia"
+    ],
+    "deadlineType": "date",
+    "deadlineNote": "LOI due February 10. Announcement scheduled for January 19, 2027 and full proposal due March 31. Verify cutoff times and the LOI process in the call.",
+    "url": "https://georgiactsa.org/_includes/documents/sections/news/georgia-core-flyer.pdf",
+    "amount": "Amount to be announced",
+    "eligibility": "At least two Georgia institutions. Early-career investigators are encouraged. Confirm PI and institutional rules in the full call.",
+    "route": "Two or more Georgia institutions",
+    "reason": "",
+    "institutionCountry": "US",
+    "deadlineTimezone": "America/New_York",
+    "relatedSources": [
+      {
+        "label": "Georgia CTSA bulletin",
+        "url": "https://georgiactsa.org/news-events/eroundup/2026/121126/index.html"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2027-01-15",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "georgia-ctsa-27",
+    "title": "Clinical and Translational Research Pilot Grants",
+    "agency": "Georgia CTSA",
+    "code": "Georgia CTSA 2027",
+    "summary": "Pilot methods, secondary data analysis and digital biomarker validation for clinical and translational research.",
+    "tags": [
+      "Biomedical",
+      "Clinical",
+      "Machine learning"
+    ],
+    "collections": [
+      "georgia",
+      "ml"
+    ],
+    "deadlineType": "date",
+    "deadlineNote": "Required LOI by 5 pm. Invited applications due March 1, 2027 at 5 pm. Verify the time zone for both stages.",
+    "url": "https://georgiactsa.org/funding/pilot-grants.html",
+    "amount": "Direct costs up to US$40,000 for one partner or US$50,000 with substantial participation by multiple partners. Each institution is capped at US$40,000.",
+    "eligibility": "Only full-time faculty at Emory, Georgia Tech, Morehouse School of Medicine or UGA may apply. One application per faculty member. No overlapping funded aims. Confirm any outside collaborator role.",
+    "route": "Partner-school PI only · GSU cannot lead",
+    "reason": "",
+    "institutionCountry": "US",
+    "deadlineTimezone": "America/New_York",
+    "cutoffLabel": "5 pm · check zone",
+    "amountLabel": "Up to US$40,000–50,000",
+    "relatedSources": [
+      {
+        "label": "Full call (PDF)",
+        "url": "https://georgiactsa.org/_includes/documents/sections/news/georgia-ctsa-pilots-rfp-2027.pdf"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "georgia-adrc",
+    "title": "Alzheimer’s Disease Research Center pilot projects",
+    "agency": "Emory University",
+    "code": "Georgia ADRC",
+    "summary": "Pilot research on Alzheimer’s disease and mild cognitive impairment.",
+    "tags": [
+      "Neuroscience",
+      "Biomedical",
+      "Cognition"
+    ],
+    "collections": [
+      "georgia"
+    ],
+    "deadlineType": "unknown",
+    "deadlineNote": "The center expects to announce the next call in early 2027.",
+    "url": "https://alzheimers.emory.edu/research/for-researchers/pilot-projects/call-for-projects.html",
+    "amount": "Awaiting next call",
+    "eligibility": "Confirm institutional and career-stage eligibility when the new call appears. External faculty eligibility is unconfirmed.",
+    "route": "Check the next call",
+    "reason": "",
+    "institutionCountry": "US"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2027-03-05T23:59",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "georgia-alg-research-31",
+    "title": "Research Grants · Round 31",
+    "agency": "Affordable Learning Georgia",
+    "code": "University System of Georgia",
+    "summary": "Study the effects of open education, beyond basic course outcomes.",
+    "tags": [
+      "OER",
+      "Statistics education",
+      "Experimental design",
+      "Teaching"
+    ],
+    "collections": [
+      "georgia"
+    ],
+    "deadlineType": "fixed",
+    "deadlineNote": "Due March 5 at 11:59 pm Eastern. Arrange signed support letters before submission.",
+    "url": "https://affordablelearninggeorgia.org/grants/apply/",
+    "amount": "Up to US$10,000 total, capped at US$2,000 per team member.",
+    "eligibility": "University System of Georgia teams. Include at least one non-instructional collaborator to manage or conduct the research. Each institution needs a support letter signed by a chair, dean or provost outside the team.",
+    "route": "USG campus team",
+    "reason": "",
+    "institutionCountry": "US",
+    "deadlineTimezone": "America/New_York",
+    "amountLabel": "Up to US$10,000",
+    "relatedSources": [
+      {
+        "label": "Round 31 call (DOCX)",
+        "url": "https://affordablelearninggeorgia.org/wp-content/uploads/RFP_current-R31.docx"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2027-03-05T23:59",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "georgia-alg-transformation-31",
+    "title": "Transformation Grants · Round 31",
+    "agency": "Affordable Learning Georgia",
+    "code": "University System of Georgia",
+    "summary": "Replace commercial course materials with free or low-cost resources.",
+    "tags": [
+      "OER",
+      "Statistics education",
+      "Experimental design",
+      "Teaching"
+    ],
+    "collections": [
+      "georgia"
+    ],
+    "deadlineType": "fixed",
+    "deadlineNote": "Due March 5 at 11:59 pm Eastern. Arrange signed support letters before submission.",
+    "url": "https://affordablelearninggeorgia.org/grants/apply/",
+    "amount": "Up to US$30,000 total, capped at US$5,000 per team member.",
+    "eligibility": "University System of Georgia teams. Confirm course, savings and implementation commitments. Each institution needs a support letter signed by a chair, dean or provost outside the team.",
+    "route": "USG campus team",
+    "reason": "",
+    "institutionCountry": "US",
+    "deadlineTimezone": "America/New_York",
+    "amountLabel": "Up to US$30,000",
+    "relatedSources": [
+      {
+        "label": "Round 31 call (DOCX)",
+        "url": "https://affordablelearninggeorgia.org/wp-content/uploads/RFP_current-R31.docx"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2027-03-05T23:59",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "georgia-alg-improvement-31",
+    "title": "Continuous Improvement Grants · Round 31",
+    "agency": "Affordable Learning Georgia",
+    "code": "University System of Georgia",
+    "summary": "Improve existing open educational resources for use in courses.",
+    "tags": [
+      "OER",
+      "Statistics education",
+      "Experimental design",
+      "Teaching"
+    ],
+    "collections": [
+      "georgia"
+    ],
+    "deadlineType": "fixed",
+    "deadlineNote": "Due March 5 at 11:59 pm Eastern. Arrange signed support letters before submission.",
+    "url": "https://affordablelearninggeorgia.org/grants/apply/",
+    "amount": "Up to US$10,000 total, capped at US$2,000 per team member.",
+    "eligibility": "University System of Georgia teams. Document the existing resources and planned improvements. Each institution needs a support letter signed by a chair, dean or provost outside the team.",
+    "route": "USG campus team",
+    "reason": "",
+    "institutionCountry": "US",
+    "deadlineTimezone": "America/New_York",
+    "amountLabel": "Up to US$10,000",
+    "relatedSources": [
+      {
+        "label": "Round 31 call (DOCX)",
+        "url": "https://affordablelearninggeorgia.org/wp-content/uploads/RFP_current-R31.docx"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2027-03-12",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "georgia-sea-28",
+    "title": "Biennial Research Competition · 2028–30",
+    "agency": "Georgia Sea Grant",
+    "code": "Georgia Sea Grant",
+    "summary": "Conceptual or collaborative research addressing Georgia coastal needs, including forecasting and environmental data analysis.",
+    "tags": [
+      "Time series",
+      "Coastal",
+      "Forecasting",
+      "Climate"
+    ],
+    "collections": [
+      "georgia"
+    ],
+    "deadlineType": "date",
+    "deadlineNote": "Pre-proposal required by 11:30 pm. Full proposals due May 28, 2027 at 11:30 pm. The revised call allows all pre-proposal submitters to proceed, while the overview mentions invitations. Confirm with the program. Confirm the time zone. Allow up to two weeks for eSeaGrant registration.",
+    "url": "https://gacoast.uga.edu/research/biennial-funding/",
+    "amount": "Up to US$30,000 per year for conceptual projects or US$75,000 per year for collaborative projects for up to two years. A 50% nonfederal match is required.",
+    "eligibility": "Eligible Georgia institutions include colleges and universities. Lead only one proposal across tracks and serve as co-investigator on at most two.",
+    "route": "Georgia institution + matching funds",
+    "reason": "",
+    "institutionCountry": "US",
+    "deadlineTimezone": "America/New_York",
+    "cutoffLabel": "11:30 pm · check zone",
+    "amountLabel": "Up to US$30k or $75k/year",
+    "relatedSources": [
+      {
+        "label": "Updated call (PDF)",
+        "url": "https://gacoast.uga.edu/wp-content/uploads/2026/12/GASG-MAREX-RFP-2028-30_Updated-Dec152026.pdf"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "georgia-sea-development",
+    "title": "Program Development Grants",
+    "agency": "Georgia Sea Grant",
+    "code": "Georgia Sea Grant",
+    "summary": "Short projects responding to emerging coastal problems or research opportunities.",
+    "tags": [
+      "Coastal",
+      "Climate",
+      "Forecasting"
+    ],
+    "collections": [
+      "georgia"
+    ],
+    "deadlineType": "unknown",
+    "deadlineNote": "Submit a proposal of up to five pages by email using the official instructions. Allow 30 days for review. Confirm funding availability.",
+    "url": "https://gacoast.uga.edu/research/program-development/",
+    "amount": "Typically below US$10,000",
+    "eligibility": "Demonstrate alignment with the strategic plan and confirm the proposed team and costs with Georgia Sea Grant.",
+    "route": "Georgia coastal research",
+    "reason": "",
+    "institutionCountry": "US"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "students",
+    "support": "Fellowship",
+    "id": "georgia-sea-trainee",
+    "title": "Research Traineeships",
+    "agency": "Georgia Sea Grant",
+    "code": "Georgia Sea Grant",
+    "summary": "Student-led coastal research with faculty and professional guidance.",
+    "tags": [
+      "Marine science",
+      "Coastal",
+      "Research"
+    ],
+    "collections": [
+      "georgia",
+      "students"
+    ],
+    "deadlineType": "unknown",
+    "deadlineNote": "Intake is currently closed. Reopens in early 2027 with no confirmed deadline.",
+    "url": "https://gacoast.uga.edu/student-opportunities/research-traineeship/",
+    "amount": "Up to US$5,000 for undergraduate students or US$25,000 for graduate students.",
+    "eligibility": "Full-time students in a marine or coastal-related program at a Georgia institution by acceptance. Both an academic and a professional mentor are needed.",
+    "route": "Georgia students + two mentors",
+    "reason": "",
+    "institutionCountry": "US",
+    "amountLabel": "US$5k or $25k maximum",
+    "studentAccess": "check"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2027-02-15",
+    "audience": "students",
+    "support": "Grant",
+    "id": "gsu-dean-spring-27",
+    "title": "Dean’s Graduate Research Grant · Spring 2027",
+    "agency": "Georgia State University",
+    "code": "GSU Arts & Sciences",
+    "summary": "Research supplies, software, training and eligible travel to present scholarly work.",
+    "tags": [
+      "Graduate research",
+      "Travel",
+      "Software"
+    ],
+    "collections": [
+      "georgia",
+      "students"
+    ],
+    "deadlineType": "date",
+    "deadlineNote": "Applications open January 15 and close February 15, 2027. Confirm cutoff time.",
+    "url": "https://cas.gsu.edu/deans-graduate-research-grant/",
+    "amount": "Up to US$1,000 per award, maximum two awards per degree program.",
+    "eligibility": "Enrolled Arts & Sciences PhD, MA, MFA, MIS or MS students in good standing who meet continuous enrollment rules. Certificate and dual-degree students are excluded.",
+    "route": "GSU graduate students",
+    "reason": "",
+    "institutionCountry": "US",
+    "deadlineTimezone": "America/New_York",
+    "amountLabel": "Up to US$1,000",
+    "studentAccess": "check"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "students",
+    "support": "Grant",
+    "id": "gsu-curci",
+    "title": "Undergraduate Travel Allowances",
+    "agency": "Georgia State University",
+    "code": "GSU CURCI",
+    "summary": "Reimbursement of approved expenses for scholarly events, presentations and creative inquiry.",
+    "tags": [
+      "Travel",
+      "Conferences"
+    ],
+    "collections": [
+      "georgia",
+      "students"
+    ],
+    "deadlineType": "unknown",
+    "deadlineNote": "Eligible events run through May 31, 2027. Check intake before travel. This is an event window.",
+    "url": "https://curci.gsu.edu/curci-travel-allowances/",
+    "amount": "Up to US$1,000",
+    "eligibility": "Eligible Georgia State undergraduates pay up front. Check approval and documentation requirements before booking.",
+    "route": "GSU undergraduates",
+    "reason": "",
+    "institutionCountry": "US",
+    "studentAccess": "check"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "students",
+    "support": "Assistantship",
+    "id": "gsu-honors",
+    "title": "Honors Research Assistantships",
+    "agency": "Georgia State University",
+    "code": "GSU Honors College",
+    "summary": "Paid undergraduate research with a faculty mentor.",
+    "tags": [
+      "Undergraduate research"
+    ],
+    "collections": [
+      "georgia",
+      "students"
+    ],
+    "deadlineType": "unknown",
+    "deadlineNote": "Recruitment depends on student status and the academic term. Check Honors College instructions.",
+    "url": "https://honors.gsu.edu/university-assistantship-program-faqs/",
+    "amount": "Up to US$2,500 per year in hourly wages",
+    "eligibility": "Incoming students by invitation or current Honors students with a 3.5 GPA and a mentor recommendation. Check work authorization.",
+    "route": "GSU Honors students",
+    "reason": "",
+    "institutionCountry": "US",
+    "studentAccess": "check"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "students",
+    "support": "Assistantship",
+    "id": "gsu-math-assistants",
+    "title": "Mathematics & Statistics Graduate Assistantships",
+    "agency": "Georgia State University",
+    "code": "GSU Mathematics and Statistics",
+    "summary": "Teaching, lab and research assistantships for graduate study in mathematics and statistics.",
+    "tags": [
+      "Mathematics",
+      "Statistics",
+      "Machine learning"
+    ],
+    "collections": [
+      "georgia",
+      "ml",
+      "students"
+    ],
+    "deadlineType": "unknown",
+    "deadlineNote": "Check the applicable degree program and admission term for deadlines.",
+    "url": "https://mathstat.gsu.edu/financial-support/",
+    "amount": "Varies by appointment",
+    "eligibility": "MS and PhD students in the department. Additional positions are available to doctoral students.",
+    "route": "GSU MS and PhD students",
+    "reason": "",
+    "institutionCountry": "US",
+    "studentAccess": "check"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2026-10-07",
+    "audience": "students",
+    "support": "Grant",
+    "id": "gsu-dissertation-26",
+    "title": "Dissertation Grants · Fall 2026",
+    "agency": "Georgia State University",
+    "code": "GSU dissertation research",
+    "summary": "Dissertation research near degree completion.",
+    "tags": [
+      "PhD",
+      "Graduate research"
+    ],
+    "collections": [
+      "georgia",
+      "students"
+    ],
+    "deadlineType": "date",
+    "deadlineNote": "Closed October 7, 2026. No subsequent deadline confirmed.",
+    "url": "https://ursa.research.gsu.edu/research-development/internal-grants-program/",
+    "amount": "See the archived competition",
+    "eligibility": "GSU doctoral students within two years of completing the dissertation and doctorate.",
+    "route": "GSU doctoral students",
+    "reason": "",
+    "institutionCountry": "US",
+    "deadlineTimezone": "America/New_York",
+    "studentAccess": "check",
+    "relatedSources": [
+      {
+        "label": "Apply in InfoReady",
+        "url": "https://gsu.infoready4.com/#freeformCompetitionDetail/2029544"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "students",
+    "support": "Scholarship",
+    "id": "georgia-hope",
+    "title": "HOPE Scholarship",
+    "agency": "Georgia Student Finance Commission",
+    "code": "GAfutures",
+    "summary": "State tuition support at eligible Georgia colleges and universities.",
+    "tags": [
+      "Tuition",
+      "Undergraduate"
+    ],
+    "collections": [
+      "georgia",
+      "students"
+    ],
+    "deadlineType": "unknown",
+    "deadlineNote": "File the FAFSA or GSFAPP by the earlier of the last day of the term or withdrawal. Check campus processing dates.",
+    "url": "https://www.gafutures.org/hope-state-aid-programs/hope-zell-miller-scholarships/hope-scholarship/application-and-deadline",
+    "amount": "Varies by institution and enrollment",
+    "eligibility": "Georgia residency, US citizenship or eligible noncitizen status, eligible undergraduate enrollment and HOPE academic and other criteria apply.",
+    "route": "Georgia resident undergraduates",
+    "reason": "",
+    "institutionCountry": "US",
+    "studentAccess": "check",
+    "relatedSources": [
+      {
+        "label": "Eligibility",
+        "url": "https://www.gafutures.org/hope-state-aid-programs/hope-zell-miller-scholarships/hope-scholarship/basic-eligibility/"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "students",
+    "support": "Scholarship",
+    "id": "georgia-zell",
+    "title": "Zell Miller Scholarship",
+    "agency": "Georgia Student Finance Commission",
+    "code": "GAfutures",
+    "summary": "State tuition support at eligible Georgia colleges and universities.",
+    "tags": [
+      "Tuition",
+      "Undergraduate"
+    ],
+    "collections": [
+      "georgia",
+      "students"
+    ],
+    "deadlineType": "unknown",
+    "deadlineNote": "File the FAFSA or GSFAPP by the earlier of the last day of the term or withdrawal. Check campus processing dates.",
+    "url": "https://www.gafutures.org/hope-state-aid-programs/hope-zell-miller-scholarships/zell-miller-scholarship/application-procedure-and-deadline/",
+    "amount": "Varies by institution and enrollment",
+    "eligibility": "Georgia residency, US citizenship or eligible noncitizen status, eligible undergraduate enrollment and Zell Miller academic and other criteria apply.",
+    "route": "Georgia resident undergraduates",
+    "reason": "",
+    "institutionCountry": "US",
+    "studentAccess": "check",
+    "relatedSources": [
+      {
+        "label": "Eligibility",
+        "url": "https://www.gafutures.org/hope-state-aid-programs/hope-zell-miller-scholarships/zell-miller-scholarship/basic-eligibility/"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2027-01-15",
+    "audience": "faculty",
+    "support": "Research visit",
+    "overseasFaculty": true,
+    "id": "fields-fellowship",
+    "title": "Fields Research Fellowships",
+    "agency": "Fields Institute",
+    "code": "Toronto · visiting mathematical scientists",
+    "summary": "Spend one to three months on collaborative mathematical research at Fields or with a principal sponsoring university.",
+    "tags": [
+      "Statistics",
+      "Mathematics",
+      "Collaboration"
+    ],
+    "collections": [
+      "canada"
+    ],
+    "deadlineType": "date",
+    "deadlineNote": "Annual deadlines are January 15, May 15 and September 15. Submit at least three months before arrival. Visits must start on or after April 1, 2027 and respect the three-month lead time.",
+    "url": "https://fieldsinstitute.ca/honours-and-fellowships/fields-research-fellowships",
+    "amount": "Living allowance up to CAD 4,000 per month of full-time residence, plus office space and access to Fields.",
+    "eligibility": "Faculty or research scientists at a principal sponsoring university or institution may nominate an outside collaborator. Visitors must live outside Greater Toronto. All nationalities are welcome.",
+    "route": "Sponsoring institution nominates visitor",
+    "reason": "",
+    "deadlineTimezone": "America/Toronto",
+    "amountLabel": "Up to CAD 4,000/month"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2027-02-15",
+    "audience": "faculty",
+    "support": "Grant",
+    "overseasFaculty": true,
+    "id": "fields-gsa",
+    "title": "General Scientific Activities",
+    "agency": "Fields Institute",
+    "code": "Fields GSA",
+    "summary": "Plan a mathematical sciences workshop, conference or training activity involving the Canadian community.",
+    "tags": [
+      "Statistics",
+      "Mathematics",
+      "Conferences",
+      "Workshops"
+    ],
+    "collections": [
+      "canada"
+    ],
+    "deadlineType": "date",
+    "deadlineNote": "Annual rounds on February 15, June 15 and October 15. Allow nine months before the event. Requests over CAD 50,000 use February or October only.",
+    "url": "https://www.fieldsinstitute.ca/resources/general-scientific-activity-proposals",
+    "amount": "Event budget by proposal. Requests above CAD 50,000 go to the Scientific Advisory Panel.",
+    "eligibility": "A member of the Canadian mathematical sciences community should submit on behalf of the committee. International co-organizers are encouraged.",
+    "route": "Canadian submitter + international organizers",
+    "reason": "",
+    "deadlineTimezone": "America/Toronto",
+    "amountLabel": "Event budget by proposal"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2027-03-15",
+    "audience": "faculty",
+    "support": "Grant",
+    "overseasFaculty": true,
+    "id": "fields-thematic",
+    "title": "Thematic and Focus Programs",
+    "agency": "Fields Institute",
+    "code": "Fields Institute",
+    "summary": "Organize a concentrated research program in the mathematical sciences with visiting scientists and training activities.",
+    "tags": [
+      "Mathematics",
+      "Statistics",
+      "Workshops"
+    ],
+    "collections": [
+      "canada"
+    ],
+    "deadlineType": "date",
+    "deadlineNote": "Submit a proposal or letter of intent by March 15 or September 15 each year. Fields recommends planning at least two years ahead.",
+    "url": "https://www.fieldsinstitute.ca/resources/thematic-and-focus-program-proposals",
+    "amount": "Program budget by proposal",
+    "eligibility": "Build a scientific organizing team with Canadian and international participation. Check Fields hosting, duration and participation requirements.",
+    "route": "Canadian and international organizers",
+    "reason": "",
+    "deadlineTimezone": "America/Toronto"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2027-02-01",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "crm-general",
+    "title": "General Scientific Program",
+    "agency": "Centre de recherches mathématiques",
+    "code": "CRM Montréal",
+    "summary": "Workshops, schools, outreach and conferences in mathematics and related disciplines outside a thematic program.",
+    "tags": [
+      "Mathematics",
+      "Statistics",
+      "Workshops"
+    ],
+    "collections": [
+      "canada"
+    ],
+    "deadlineType": "date",
+    "deadlineNote": "Annual rounds on February 1, June 1 and October 1. Events lasting a week or more require nine months of lead time.",
+    "url": "https://www.crmath.ca/en/activities/proposing-an-activity/",
+    "amount": "Budget by proposal. Requests over CAD 7,000 receive additional review.",
+    "eligibility": "Demonstrate scientific value for CRM members and confirm local organization, location and budget with CRM.",
+    "route": "Organizer · demonstrate CRM relevance",
+    "reason": "",
+    "deadlineTimezone": "America/Toronto",
+    "amountLabel": "Event budget by proposal"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Research visit",
+    "overseasFaculty": true,
+    "id": "canssi-ssc-visitor",
+    "title": "CANSSI–SSC Visitor Program",
+    "agency": "CANSSI",
+    "code": "Canadian Statistical Sciences Institute",
+    "summary": "Visit a Canadian statistics group for two to five days and present a recorded seminar on statistics or data science.",
+    "tags": [
+      "Statistics",
+      "Data science",
+      "Machine learning",
+      "Seminar"
+    ],
+    "collections": [
+      "canada",
+      "ml"
+    ],
+    "deadlineType": "rolling",
+    "deadlineNote": "The host should submit at least three months before the visit.",
+    "url": "https://canssi.ca/program/canssi-ssc-visitor-program/",
+    "amount": "Eligible expenses can include travel, accommodation and an honorarium. Amount varies with the visit.",
+    "eligibility": "A CANSSI member university requests support for a leading Canadian or international statistical scientist. Coordinate the seminar and student activities with the host.",
+    "route": "Canadian member university hosts",
+    "reason": "",
+    "amountLabel": "Travel, lodging & honorarium"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "both",
+    "support": "Grant",
+    "id": "canssi-conferences",
+    "title": "Conferences and Workshops",
+    "agency": "CANSSI",
+    "code": "Canadian Statistical Sciences Institute",
+    "summary": "Support for statistical sciences meetings, with preference for graduate students, postdocs and early-career participants.",
+    "tags": [
+      "Statistics",
+      "Data science",
+      "Workshops",
+      "Conferences"
+    ],
+    "collections": [
+      "canada"
+    ],
+    "deadlineType": "rolling",
+    "deadlineNote": "Proposals accepted at any time. Apply early in event planning.",
+    "url": "https://canssi.ca/program/conferences-workshops/",
+    "amount": "Typically CAD 500–2,000. Requests above CAD 5,000 require additional review.",
+    "eligibility": "Faculty, postdocs and students can propose events benefiting Canadian statistical science. Confirm NSERC-allowable expenses and arrangements for non-Canadian institutions.",
+    "route": "Event organizers · Canadian impact",
+    "reason": "",
+    "amountLabel": "Usually CAD 500–2,000"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "canssi-social-good",
+    "title": "Research for Social Good",
+    "agency": "CANSSI",
+    "code": "Canadian Statistical Sciences Institute",
+    "summary": "Rapid statistical research on emerging public-interest problems, involving students or postdocs.",
+    "tags": [
+      "Statistics",
+      "Public interest",
+      "Data science",
+      "Public health"
+    ],
+    "collections": [
+      "canada"
+    ],
+    "deadlineType": "rolling",
+    "deadlineNote": "Rolling review for projects with immediate societal impact.",
+    "url": "https://canssi.ca/program/research-for-social-good/",
+    "amount": "Depends on team size and scope",
+    "eligibility": "Lead investigators must be statistical scientists at CANSSI member institutions. External collaborators should confirm their roles with a member PI.",
+    "route": "CANSSI member leads",
+    "reason": ""
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "both",
+    "support": "Grant",
+    "id": "canssi-training",
+    "title": "Student-Focused Activities",
+    "agency": "CANSSI",
+    "code": "Canadian Statistical Sciences Institute",
+    "summary": "Training events and activities for students in statistics and data science.",
+    "tags": [
+      "Statistics",
+      "Training",
+      "Workshops"
+    ],
+    "collections": [
+      "canada"
+    ],
+    "deadlineType": "rolling",
+    "deadlineNote": "Submit at least two months before the event.",
+    "url": "https://canssi.ca/program/student-focused-activities/",
+    "amount": "Typically CAD 500–3,000 for shorter activities. Discuss longer programs with the director.",
+    "eligibility": "Faculty, postdocs or students at CANSSI member universities may apply. Visitors need a member organizer.",
+    "route": "CANSSI member organizers",
+    "reason": "",
+    "amountLabel": "Usually CAD 500–3,000"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "canssi-supervision",
+    "title": "Collaborative Supervision Program",
+    "agency": "CANSSI",
+    "code": "Canadian Statistical Sciences Institute",
+    "summary": "Enhanced training and joint supervision for statistical science students.",
+    "tags": [
+      "Statistics",
+      "Graduate supervision"
+    ],
+    "collections": [
+      "canada"
+    ],
+    "deadlineType": "pending",
+    "deadlineNote": "Applications are on hold. No reopening date announced.",
+    "url": "https://canssi.ca/program/collaborative-supervision-program/",
+    "amount": "CAD 15,000",
+    "eligibility": "Member faculty applicants should check supervisor and student rules when the program resumes.",
+    "route": "Member faculty supervisor",
+    "reason": ""
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2026-05-22",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "canssi-crt-26",
+    "title": "Collaborative Research Teams · 2026",
+    "agency": "CANSSI",
+    "code": "Canadian Statistical Sciences Institute",
+    "summary": "Three-year collaborative statistical sciences projects and trainee development.",
+    "tags": [
+      "Statistics",
+      "Biostatistics",
+      "Data science"
+    ],
+    "collections": [
+      "canada"
+    ],
+    "deadlineType": "date",
+    "deadlineNote": "Closed May 22, 2026. No new application date assumed.",
+    "url": "https://canssi.ca/program/collaborative-research-teams/",
+    "amount": "Up to CAD 210,000 per team over three years",
+    "eligibility": "At least three leads from member institutions. At least half of the leads must be statistical scientists. Prior Discovery Grant or equivalent individual tri-agency award required for leads.",
+    "route": "CANSSI member faculty lead",
+    "reason": "",
+    "deadlineTimezone": "America/Toronto",
+    "amountLabel": "Up to CAD 210,000"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Grant",
+    "overseasFaculty": true,
+    "id": "pims-discretionary",
+    "title": "Discretionary funding for small activities",
+    "agency": "PIMS",
+    "code": "Pacific Institute for the Mathematical Sciences",
+    "summary": "Short visits and small, timely mathematical research activities that benefit the PIMS network.",
+    "tags": [
+      "Mathematics",
+      "Statistics",
+      "Workshops",
+      "Visitors"
+    ],
+    "collections": [
+      "canada"
+    ],
+    "deadlineType": "rolling",
+    "deadlineNote": "Small activities can be proposed throughout the year at least six weeks ahead. Seminars and colloquia have separate rules.",
+    "url": "https://www.pims.math.ca/programs/scientific/scientific-proposals",
+    "amount": "Up to CAD 5,000",
+    "eligibility": "A network applicant leads. External participants may join, but funds cannot be transferred to nonmember institutions. Individual travel alone is excluded.",
+    "route": "PIMS network lead",
+    "reason": ""
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Research visit",
+    "overseasFaculty": true,
+    "id": "perimeter-visitors",
+    "title": "Visiting Researchers Program",
+    "agency": "Perimeter Institute",
+    "code": "Perimeter Institute for Theoretical Physics",
+    "summary": "Research visits in theoretical physics, cosmology, particle physics, mathematical physics and related fields.",
+    "tags": [
+      "Cosmology",
+      "Particle physics",
+      "Mathematical physics",
+      "Astrophysics"
+    ],
+    "collections": [
+      "canada"
+    ],
+    "deadlineType": "rolling",
+    "deadlineNote": "Apply at least six months before arrival. January, April, July and October are review months.",
+    "url": "https://perimeterinstitute.ca/jobs/visiting-researchers-program",
+    "amount": "Visit arrangements by agreement. Confirm costs and financial support before travel.",
+    "eligibility": "Primarily faculty on sabbatical. Outstanding researchers from closely related fields may also apply. A substantive physics connection is needed.",
+    "route": "Direct inquiry · physics research visit",
+    "reason": "",
+    "amountLabel": "Confirm visitor support"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "both",
+    "support": "Research visit",
+    "overseasFaculty": true,
+    "id": "mitacs-globalink-regular",
+    "title": "Globalink Research Award · regular stream",
+    "agency": "Mitacs",
+    "code": "Mitacs GRA",
+    "summary": "International research placements with Canadian and overseas supervisors. This stream is separate from the G7 AI call.",
+    "tags": [
+      "Research mobility",
+      "Graduate research",
+      "International collaboration"
+    ],
+    "collections": [
+      "canada",
+      "students"
+    ],
+    "deadlineType": "rolling",
+    "deadlineNote": "Regular applications are ongoing subject to funds. Plan at least 16 weeks before the proposed start.",
+    "url": "https://www.mitacs.ca/our-programs/globalink-research-award/",
+    "amount": "CAD 6,000 per internship unit of 12–24 weeks, with one or two units possible.",
+    "eligibility": "Senior undergraduates, graduate students and postdocs. Confirm Canadian partner allocation and endorsement, participating countries, direction of travel, citizenship and previous host restrictions. Faculty supervise the intern. The Canadian supervisor must be eligible for Tri-Agency funding.",
+    "route": "Trainee + two academic supervisors",
+    "reason": "",
+    "amountLabel": "CAD 6,000 per unit"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "nserc-alliance-advantage",
+    "title": "Alliance Advantage",
+    "agency": "NSERC",
+    "code": "NSERC Alliance",
+    "summary": "Academic research with an external partner contributing to the project.",
+    "tags": [
+      "Industry",
+      "Partnerships",
+      "Natural sciences",
+      "Engineering",
+      "Machine learning"
+    ],
+    "collections": [
+      "canada",
+      "industry",
+      "ml"
+    ],
+    "deadlineType": "rolling",
+    "deadlineNote": "No fixed deadline. Allow for Canadian institutional approvals and any required partner assessment.",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/alliance-advantage",
+    "amount": "CAD 20,000 to CAD 1 million per year for one to five years.",
+    "eligibility": "An eligible Canadian university researcher applies with a qualified private, public or nonprofit partner. NSERC normally matches eligible partner cash two to one. Confirm cost sharing. A foreign appointment alone does not qualify a PI. Confirm any external collaborator role and expenses.",
+    "route": "Eligible Canadian PI + nonacademic partner",
+    "reason": "",
+    "institutionCountry": "CA",
+    "amountLabel": "CAD 20k–1M/year",
+    "relatedSources": [
+      {
+        "label": "NSERC eligibility",
+        "url": "https://nserc-crsng.canada.ca/en/funding/eligibility/individual-eligibility"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "nserc-alliance-society",
+    "title": "Alliance Society",
+    "agency": "NSERC",
+    "code": "NSERC Alliance",
+    "summary": "University partnerships tackling a societal challenge with broad public benefit.",
+    "tags": [
+      "Industry",
+      "Partnerships",
+      "Natural sciences",
+      "Engineering",
+      "Machine learning"
+    ],
+    "collections": [
+      "canada",
+      "industry",
+      "ml"
+    ],
+    "deadlineType": "rolling",
+    "deadlineNote": "No fixed deadline. Allow for Canadian institutional approvals and any required partner assessment.",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/alliance-society",
+    "amount": "CAD 20,000 to CAD 500,000 per year for one to five years.",
+    "eligibility": "An eligible Canadian university researcher applies with a qualified private, public or nonprofit partner. Check societal impact and how the results will be shared beyond the partners. A foreign appointment alone does not qualify a PI. Confirm any external collaborator role and expenses.",
+    "route": "Eligible Canadian PI + nonacademic partner",
+    "reason": "",
+    "institutionCountry": "CA",
+    "amountLabel": "CAD 20k–500k/year",
+    "relatedSources": [
+      {
+        "label": "NSERC eligibility",
+        "url": "https://nserc-crsng.canada.ca/en/funding/eligibility/individual-eligibility"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2028-02-01T20:00",
+    "audience": "faculty",
+    "support": "Research award",
+    "overseasFaculty": true,
+    "id": "canada-impact-emerging",
+    "title": "Canada Impact+ Emerging Leaders",
+    "agency": "Government of Canada",
+    "code": "Canada Impact+",
+    "summary": "Support for an independent research program in a strategic area such as AI or health through recruitment to a Canadian tenure-track position.",
+    "tags": [
+      "Artificial intelligence",
+      "Machine learning",
+      "Health",
+      "Early career"
+    ],
+    "collections": [
+      "canada",
+      "ml"
+    ],
+    "deadlineType": "fixed",
+    "deadlineNote": "Institutional submission by February 1, 2028 at 8 pm Eastern. Recruitment and nomination come first. This deadline applies only to institutions that secured an allocation in the earlier chair competition.",
+    "url": "https://www.canada.ca/en/impact-plus-chairs/program-details/competition/2026/apply.html",
+    "amount": "CAD 100,000 per year for six years. A further six years is possible after review.",
+    "eligibility": "An institution with an Emerging Leaders allocation must recruit and nominate an early-career researcher in the related chair’s priority area. The nominee must live and work outside Canada when the chair is accepted. Confirm career stage and recruitment terms.",
+    "route": "Canadian recruitment · relocation required",
+    "reason": "",
+    "deadlineTimezone": "America/Toronto",
+    "amountLabel": "CAD 100,000/year × 6"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2026-11-04T12:00",
+    "audience": "faculty",
+    "support": "Research award",
+    "overseasFaculty": true,
+    "id": "cifar-global-26",
+    "title": "Global Scholars Program · 2026 call",
+    "agency": "CIFAR",
+    "code": "CIFAR Global Scholars",
+    "summary": "International interdisciplinary research and leadership development for new independent PIs.",
+    "tags": [
+      "Early career",
+      "Interdisciplinary research"
+    ],
+    "collections": [
+      "canada"
+    ],
+    "deadlineType": "fixed",
+    "deadlineNote": "Closed November 4, 2026 at noon Eastern. Check the next call for participating research areas and career windows.",
+    "url": "https://cifarportal.smapply.io/prog/cifar_global_scholars_program/",
+    "amount": "Research support and leadership training",
+    "eligibility": "PhD or equivalent, program fit, independent research and graduate training responsibilities. Full-time tenure-track status where applicable and appointment through March 2029 required for this round.",
+    "route": "International early-career researchers",
+    "reason": "",
+    "deadlineTimezone": "America/Toronto"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2027-09-08",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "gsu-faculty-cycle1-2028",
+    "title": "Faculty Internal Grants · Cycle 1",
+    "agency": "Georgia State University",
+    "code": "GSU FIG",
+    "summary": "Calendar-year research, scholarship and creative projects at Georgia State.",
+    "tags": [
+      "Research",
+      "Statistics"
+    ],
+    "collections": [
+      "georgia"
+    ],
+    "deadlineType": "date",
+    "deadlineNote": "Announced deadline for the January–December 2028 project period. Confirm opening date and cutoff time with GSU.",
+    "url": "https://ursa.research.gsu.edu/research-development/internal-grants-program/",
+    "amount": "Check the Cycle 1 call for funding tiers",
+    "eligibility": "GSU faculty. Confirm the applicable tier and internal approvals in the new call.",
+    "route": "GSU faculty",
+    "reason": "",
+    "institutionCountry": "US",
+    "deadlineTimezone": "America/New_York",
+    "relatedSources": [
+      {
+        "label": "Announced calendar",
+        "url": "https://ursa.research.gsu.edu/2026/11/20/faculty-internal-grants-program-cycle-2/"
+      }
+    ]
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "2026-10-31",
+    "audience": "faculty",
+    "support": "Grant",
+    "id": "georgia-water-plan-27",
+    "title": "Regional Water Plan Grants · SFY 2027",
+    "agency": "Georgia Environmental Protection Division",
+    "code": "Georgia EPD",
+    "summary": "Projects implementing a regional water plan, including data work tied to a specific management recommendation.",
+    "tags": [
+      "Water resources",
+      "Environment",
+      "Data analysis"
+    ],
+    "collections": [
+      "georgia"
+    ],
+    "deadlineType": "date",
+    "deadlineNote": "Closed October 31, 2026. October 9 was the optional pre-application meeting cutoff. No subsequent round assumed.",
+    "url": "https://epd.georgia.gov/public-announcements-0/outreach/grants/regional-water-plan-grant-funds",
+    "amount": "Up to US$150,000 for up to 30 months",
+    "eligibility": "Georgia state universities were eligible. Proposals had to implement a regional plan recommendation and include a letter of endorsement from the council chair or designee.",
+    "route": "State university + council endorsement",
+    "reason": "",
+    "institutionCountry": "US",
+    "deadlineTimezone": "America/New_York"
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Research visit",
+    "id": "crm-us-travel",
+    "title": "CRM–Simons travel support for US-based mathematicians",
+    "agency": "Centre de recherches mathématiques",
+    "code": "CRM Montréal",
+    "summary": "Pilot travel assistance to attend a CRM scientific activity in Montréal.",
+    "tags": [
+      "Travel",
+      "Mathematics",
+      "Statistics"
+    ],
+    "collections": [
+      "canada"
+    ],
+    "deadlineType": "unknown",
+    "deadlineNote": "The May 2025 pilot notice asks for a CV and letter of intent with the event and budget at least six weeks beforehand. Current availability is unconfirmed.",
+    "url": "https://www.crmath.ca/en/2025/05/29/participation-support-us-mathematicians/",
+    "amount": "Travel budget by request",
+    "eligibility": "For US-based mathematicians without NSF funding. Confirm discipline fit and availability with CRM.",
+    "route": "US-based · no NSF support",
+    "reason": "",
+    "overseasFaculty": true
+  },
+  {
+    "checked": "2026-12-17",
+    "deadline": "",
+    "audience": "faculty",
+    "support": "Research visit",
+    "id": "crm-simons-residence",
+    "title": "Simons–CRM Scholars-in-Residence",
+    "agency": "Centre de recherches mathématiques",
+    "code": "CRM Montréal",
+    "summary": "Visits of one to six months by mathematicians and researchers in related fields.",
+    "tags": [
+      "Mathematics",
+      "Statistics",
+      "Research collaboration"
+    ],
+    "collections": [
+      "canada"
+    ],
+    "deadlineType": "unknown",
+    "deadlineNote": "Closed. All places are filled. No next application date published.",
+    "url": "https://www.crmath.ca/en/research-support/international-research-stays/simons-crm-scholars-in-residence/",
+    "amount": "Round-trip transportation and lodging. Senior visitors may receive a research budget.",
+    "eligibility": "Outside the local CRM network. A CRM support letter is required. Junior and senior categories depend on years since the PhD.",
+    "route": "External visitor + CRM support letter",
+    "reason": "",
+    "amountLabel": "Travel & accommodation",
+    "overseasFaculty": true
+  }
 ];

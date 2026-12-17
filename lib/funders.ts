@@ -43,6 +43,22 @@ const marks = new Map<string, string>([
   ['Simons Foundation', 'simons.png'],
   ['Swiss AI Initiative', 'swiss-ai.png'],
   ['myresearchcloud.ca', 'myresearchcloud.webp'],
+  ['Affordable Learning Georgia', 'alg.png'],
+  ['CANSSI', 'canssi.png'],
+  ['CIFAR', 'cifar.svg'],
+  ['Centre de recherches mathématiques', 'crm.png'],
+  ['Emory University', 'emory.svg'],
+  ['Fields Institute', 'fields.png'],
+  ['Georgia CORE', 'georgia-core.png'],
+  ['Georgia CTSA', 'georgia-ctsa.png'],
+  ['Georgia Environmental Protection Division', 'georgia-epd.png'],
+  ['Georgia Research Alliance', 'gra.gif'],
+  ['Georgia Sea Grant', 'uga-sea-grant.png'],
+  ['Georgia State University', 'gsu.svg'],
+  ['Georgia Student Finance Commission', 'gafutures.png'],
+  ['Government of Canada', 'canada.ico'],
+  ['PIMS', 'pims.ico'],
+  ['Perimeter Institute', 'perimeter.ico'],
 ]);
 
 export function funderLogo(agency: string) {

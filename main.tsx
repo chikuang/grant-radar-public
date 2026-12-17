@@ -17,6 +17,9 @@ const initial = publicCatalog.find(g => g.id === linked)?.id;
 if (location.hash.startsWith('#code=') || location.hash.startsWith('#state=')) {
   history.replaceState(null, '', location.pathname);
 }
+const regions = ['georgia','canada','taiwan'];
+const params = new URLSearchParams(location.search);
+const selectedRegion = regions.find(key => key === params.get('region')) || '';
 const labels = {agency:'Funder',title:'Program',support:'Type',deadline:'Deadline'};
 const audienceNames = {students:'Students',faculty:'Faculty',both:'Faculty and students'};
 
@@ -36,11 +39,12 @@ function Deadline({grant:g,status,days}:Row) {
     status==='Undated' ? (g.deadlineType==='pending'?'On hold':'Check intake') : status
   }</span>;
   const stage = /^(Required )?LOI\b/i.test(g.deadlineNote) ? 'LOI' :
-    /^(Host institutional|Institutional submission)/i.test(g.deadlineNote) ? 'Host' : '';
+    /^(Host institutional|Institutional submission)/i.test(g.deadlineNote) ? 'Host' :
+    /^Pre-proposal/i.test(g.deadlineNote) ? 'Pre-proposal' : '';
   const soon = status==='Upcoming' && days!==null && days<=7;
   return <div className={'date '+status+(soon?' soon':'')}>
     <time dateTime={g.deadline.slice(0,10)}>{date(g.deadline)}</time>
-    {stage && <abbr title={stage==='LOI'?'Letter of intent':'Host institution submission'}>{stage}</abbr>}
+    {stage && <abbr title={stage==='LOI'?'Letter of intent':stage==='Host'?'Host institution submission':'Required pre-proposal'}>{stage}</abbr>}
     <small>{status==='Closed'?'Closed':cutoff(g)}{soon && ' · '+(days===0?'Today':days===1?'Tomorrow':days+' days')}</small>
   </div>;
 }
@@ -59,7 +63,8 @@ function Entry({row,open,toggle}:{row:Row;open:boolean;toggle:()=>void}) {
         </span>
       </td>
       <td className="program">
-        <a href={g.url} target="_blank" rel="noopener noreferrer">{g.title} <ArrowUpRight size={14} aria-hidden/></a>
+        <a href={g.url} target="_blank" rel="noopener noreferrer">{g.title}&nbsp;<ArrowUpRight size={14} aria-hidden/></a>
+        {g.route && <small className="route">{g.route}</small>}
       </td>
       <td className="type"><span data-kind={g.support}>{g.support}</span></td>
       <td className="funds"><span title={g.amount}>{g.amountLabel || g.amount}</span></td>
@@ -81,7 +86,7 @@ function Entry({row,open,toggle}:{row:Row;open:boolean;toggle:()=>void}) {
         <div className="links">
           <a href={g.url} target="_blank" rel="noopener noreferrer">Official page <ArrowUpRight size={13} aria-hidden/></a>
           {g.relatedSources?.map(s => <a key={s.url+s.label} href={s.url} target="_blank" rel="noopener noreferrer">{s.label} <ArrowUpRight size={13} aria-hidden/></a>)}
-          <span>Reviewed {date(g.checked)}</span>
+          <span>Last Update {date(g.checked)}</span>
         </div>
       </div>
     </td></tr>}
@@ -90,6 +95,8 @@ function Entry({row,open,toggle}:{row:Row;open:boolean;toggle:()=>void}) {
 
 function List() {
   const [query,search] = useState('');
+  const [region,setRegion] = useState(selectedRegion);
+  const [overseas,setOverseas] = useState(selectedRegion==='canada' && params.get('overseas')==='1');
   const [topic,setTopic] = useState('');
   const [audience,setAudience] = useState('');
   const [support,setSupport] = useState('');
@@ -108,13 +115,25 @@ function List() {
     }
     return () => {clearInterval(timer); window.removeEventListener('focus',refresh);};
   },[]);
+  function selectRegion(key:string, abroad=false) {
+    setRegion(key);
+    setOverseas(abroad);
+    expand(undefined);
+    const url = new URL(location.href);
+    if (key) url.searchParams.set('region',key);
+    else url.searchParams.delete('region');
+    if (abroad) url.searchParams.set('overseas','1');
+    else url.searchParams.delete('overseas');
+    url.hash = '';
+    history.replaceState(null,'',url);
+  }
   const rows = useMemo(() => publicCatalog.map(g => classify(g,now)),[now]);
-  const pool = rows.filter(r => matches(r.grant,query,topic,audience,support));
+  const pool = rows.filter(r => matches(r.grant,query,topic,audience,support,region,overseas));
   const group = (key:Filter) => key==='All'?pool:pool.filter(r => r.status===key);
   const shown = group(status).sort((a,b) => compareRows(a,b,column,reverse));
   const sections = sectionsFor(shown);
   function reset() {
-    search(''); setTopic(''); setAudience(''); setSupport(''); filter('All');
+    search(''); selectRegion(''); setTopic(''); setAudience(''); setSupport(''); filter('All');
     sortBy('deadline'); setReverse(false); expand(undefined);
   }
   function heading(key:Column) {
@@ -142,20 +161,30 @@ function List() {
           <input type="text" inputMode="search" aria-label="Search opportunities" placeholder="Search programs, funders or topics" value={query} onChange={e=>search(e.target.value)}/>
           {query && <button aria-label="Clear search" onClick={()=>search('')}><X size={16}/></button>}
         </div>
+        <FilterMenu name="All regions" value={region} change={selectRegion}>
+          {regions.map(k=><option key={k} value={k}>{collections[k]}</option>)}
+        </FilterMenu>
         <FilterMenu name="All topics" value={topic} change={setTopic}>
-          {Object.entries(collections).filter(([k])=>k!=='all').map(([k,v])=><option key={k} value={k}>{v}</option>)}
+          {Object.entries(collections).filter(([k])=>k!=='all' && !regions.includes(k)).map(([k,v])=><option key={k} value={k}>{v}</option>)}
         </FilterMenu>
         <FilterMenu name="All types" value={support} change={setSupport}>
           {types.map(t=><option key={t}>{t}</option>)}
         </FilterMenu>
-        <FilterMenu name="Everyone" value={audience} change={setAudience}>
+        <FilterMenu name="Everyone" value={audience} change={value=>{
+          setAudience(value);
+          if (value==='students' && overseas) selectRegion(region);
+        }}>
           <option value="faculty">Faculty</option><option value="students">Students</option>
         </FilterMenu>
       </div>
+      {region==='canada' && audience!=='students' && <label className="overseas">
+        <input type="checkbox" checked={overseas} onChange={e=>selectRegion(region,e.target.checked)}/>
+        Faculty based outside Canada · includes host nominations and partnerships
+      </label>}
       <div className="groups" role="group" aria-label="Deadline status">
         {statuses.map(k=><button key={k} data-filter={k} aria-pressed={status===k} onClick={()=>filter(k)}>{k==='Closed'?'Past due':k} <span>{group(k).length}</span></button>)}
         <span className="updated">Last Update <time dateTime={__LAST_UPDATE__}>{date(__LAST_UPDATE__)}</time></span>
-        {(query||topic||audience||support||status!=='All'||column!=='deadline'||reverse) && <button className="reset" onClick={reset}>Reset</button>}
+        {(query||region||topic||audience||support||status!=='All'||column!=='deadline'||reverse) && <button className="reset" onClick={reset}>Reset</button>}
       </div>
     </section>
     <div role="status" className="sr">{shown.length} opportunities</div>

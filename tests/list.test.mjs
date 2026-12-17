@@ -62,7 +62,7 @@ test('logo matching uses a reviewed local file or leaves the name alone', async 
   for (const {agency} of publicCatalog) {
     const logo = funderLogo(agency);
     if (!logo) continue;
-    assert.match(logo,/^\.\/funders\/[a-z0-9-]+\.(png|svg|ico|webp|jpeg)$/);
+    assert.match(logo,/^\.\/funders\/[a-z0-9-]+\.(png|svg|ico|webp|jpeg|gif)$/);
     const path = 'public/' + logo.slice(2);
     assert.ok(readFileSync(path).length > 0);
     assert.ok(notices.includes('(' + path + ')'));
@@ -80,4 +80,30 @@ test('sorting never mixes expired entries into the current section and filters r
   assert.equal(sectionsFor([]).length,0);
   assert.equal(sectionsFor([classify(fixed,new Date('2026-12-18T07:58Z'))])[0].id,'ongoing');
   assert.equal(sectionsFor([classify(fixed,new Date('2026-12-18T07:59Z'))])[0].id,'past-due');
+});
+
+test('regional filters combine with audience, topic, search and overseas participation',()=>{
+  const byId=id=>publicCatalog.find(g=>g.id===id);
+  const outside=publicCatalog.filter(g=>matches(g,'','','','','canada',true));
+  assert.ok(outside.length && outside.every(g=>g.audience!=='students' && g.collections.includes('canada')));
+  assert.ok(outside.includes(byId('fields-fellowship')) && outside.includes(byId('nsf-nserc-ai-quantum')));
+  assert.ok(!outside.includes(byId('nserc-discovery')) && !outside.includes(byId('nserc-alliance-advantage')));
+  assert.ok(matches(byId('myresearchcloud-free'),'canadian citizens','compute','faculty','Compute','canada',true));
+  assert.ok(!matches(byId('gsu-arctic'),'','compute','faculty','Compute','canada'));
+  assert.ok(matches(byId('gsu-arctic'),'gpu','compute','faculty','Compute','georgia'));
+  assert.ok(!matches(byId('gsu-dean-spring-27'),'','','faculty','','georgia'));
+  assert.ok(matches(byId('gsu-dean-spring-27'),'','','students','','georgia'));
+});
+
+test('regional deadlines preserve preliminary stages, unknown zones and Eastern cutoffs',()=>{
+  const byId=id=>publicCatalog.find(g=>g.id===id);
+  assert.match(cutoff(byId('gsu-faculty')),/11:59 pm .*check zone/);
+  assert.match(byId('georgia-core-28').deadlineNote,/^LOI/);
+  assert.equal(byId('georgia-core-28').deadline,'2027-02-10');
+  assert.match(byId('georgia-sea-28').deadlineNote,/^Pre-proposal/);
+  const alg=byId('georgia-alg-research-31');
+  assert.equal(classify(alg,new Date('2027-03-06T04:58Z')).status,'Upcoming');
+  assert.equal(classify(alg,new Date('2027-03-06T04:59Z')).status,'Closed');
+  assert.equal(classify(byId('fields-fellowship'),new Date('2027-01-16T04:15Z')).status,'Upcoming');
+  assert.equal(classify(byId('fields-fellowship'),new Date('2027-01-16T05:00Z')).status,'Closed');
 });

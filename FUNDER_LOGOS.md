@@ -39,3 +39,19 @@ The list uses a single mark for the named funder or the lead organisation of a j
 | Mozilla Foundation | [mozilla.svg](public/funders/mozilla.svg) | [Provider site](https://assets.mofoprod.net/static/foundation_cms/_images/primary-nav-wordmark-symbol.2a1a3947ec74.svg) |
 | NOAA Climate Program Office | [noaa.png](public/funders/noaa.png) | [Provider site](https://cpo.noaa.gov/wp-content/uploads/2023/05/NOAA-150x150.png) |
 | Moonshot AI / Kimi | [kimi.png](public/funders/kimi.png) | [Provider site](https://www.kimi.ai/pwa-192.png) |
+| Affordable Learning Georgia | [alg.png](public/funders/alg.png) | [Source](https://affordablelearninggeorgia.org/wp-content/uploads/favicon-96x96-1.png) |
+| CANSSI | [canssi.png](public/funders/canssi.png) | [Source](https://canssi.ca/wp-content/uploads/Favicon-200x200.png) |
+| CIFAR | [cifar.svg](public/funders/cifar.svg) | [Source](https://cifar.ca/wp-content/bb-icons/icon-brand/images/logo.svg) |
+| Centre de recherches mathématiques | [crm.png](public/funders/crm.png) | [Source](https://www.crmath.ca/wp-content/themes/Avada-child/dist/favicons/apple-touch-icon.png) |
+| Emory University | [emory.svg](public/funders/emory.svg) | [Source](https://template.emory.edu/sites/standard-BS4-template/public/_includes/images/eu-logo-footer.svg) |
+| Fields Institute | [fields.png](public/funders/fields.png) | [Source](https://fieldsinstitute.ca/wp-content/uploads/2023/05/print-logo-e1683584596198.png) |
+| Georgia CORE | [georgia-core.png](public/funders/georgia-core.png) | [Source](https://www.georgiacancerinfo.org/_next/image?url=https%3A%2F%2Fcdn.builder.io%2Fapi%2Fv1%2Fimage%2Fassets%252F83bf55895d424d33bc7dc4993621bd70%252F604101715bf5427892f8c1d944671241&w=256&q=75) |
+| Georgia CTSA | [georgia-ctsa.png](public/funders/georgia-ctsa.png) | [Source](https://georgiactsa.org/_includes/images/site-wide/georgiactsa-logo.png) |
+| Georgia Research Alliance | [gra.gif](public/funders/gra.gif) | [Source](https://gra.org/favicon.ico) |
+| Georgia Sea Grant | [uga-sea-grant.png](public/funders/uga-sea-grant.png) | [Source](https://gacoast.uga.edu/wp-content/themes/swisstheme/favicons/apple-touch-icon.png) |
+| Georgia State University | [gsu.svg](public/funders/gsu.svg) | [Source](https://chikuang.github.io/images/institutions/georgia-state-mark.svg) |
+| Georgia Student Finance Commission | [gafutures.png](public/funders/gafutures.png) | [Source](https://www.gafutures.org/favicon.ico) |
+| Government of Canada | [canada.ico](public/funders/canada.ico) | [Source](https://www.canada.ca/etc/designs/canada/wet-boew/assets/favicon.ico) |
+| PIMS | [pims.ico](public/funders/pims.ico) | [Source](https://www.pims.math.ca/themes/custom/euclid/favicon.ico) |
+| Perimeter Institute | [perimeter.ico](public/funders/perimeter.ico) | [Source](https://perimeterinstitute.ca/sites/default/files/PI_symbol_48px.ico) |
+| Georgia Environmental Protection Division | [georgia-epd.png](public/funders/georgia-epd.png) | [Source](https://epd.georgia.gov/apple-touch-icon.png) |
